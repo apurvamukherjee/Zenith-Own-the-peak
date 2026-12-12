@@ -1,6 +1,6 @@
 /* Always-dark hero card like .hb-train, cold instead of ember. */
 .arc-card {
-  position: relative; overflow: hidden; border-radius: 24px; padding: 16px; color: #fff;
+  position: relative; overflow: hidden; border-radius: 14px; padding: 16px; color: #fff;
   background: linear-gradient(135deg, #05070d 0%, #0e1a2b 55%, #1f3b5c 100%);
   box-shadow: inset 0 0 0 1px rgba(170, 210, 255, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.18),
     0 24px 48px -24px rgba(0, 0, 0, 0.75), 0 6px 20px -10px rgba(120, 180, 255, 0.3);
@@ -37,12 +37,12 @@
   overscroll-behavior: contain;
 }
 .arc-gate__panel {
-  width: 100%; max-width: 440px; max-height: 100%; overflow-y: auto; padding: 22px 18px; border-radius: 26px; color: #fff;
+  width: 100%; max-width: 440px; max-height: 100%; overflow-y: auto; padding: 22px 18px; border-radius: 14px; color: #fff;
   background: linear-gradient(160deg, #05070d 0%, #0e1a2b 60%, #1f3b5c 100%);
   box-shadow: inset 0 0 0 1px rgba(170, 210, 255, 0.18), 0 30px 60px -20px rgba(0, 0, 0, 0.8);
 }
 .arc-gate__title { margin: 6px 0 14px; font-size: 30px; font-weight: 800; line-height: 1.05; letter-spacing: -0.02em; }
-.arc-gate__drill { padding: 14px; border-radius: 18px; background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(170, 210, 255, 0.14); }
+.arc-gate__drill { padding: 14px; border-radius: 12px; background: rgba(255, 255, 255, 0.06); box-shadow: inset 0 0 0 1px rgba(170, 210, 255, 0.14); }
 .arc-gate__name { font-size: 20px; font-weight: 800; }
 .arc-gate__wide { display: block; width: 100%; text-align: center; }
 .arc-gate__row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 16px; }
@@ -53,7 +53,7 @@
 
 /* Checklist — themed (light/dark), unlike the always-dark hero card. */
 .arc-card + .arc-list { margin-top: 14px; }
-.arc-list { padding: 14px; border-radius: 22px; background: var(--surface); border: 1px solid var(--border); }
+.arc-list { padding: 14px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); }
 .arc-list__head { display: flex; align-items: center; gap: 8px; }
 .arc-list__xp { display: inline-flex; align-items: center; gap: 3px; font-size: 10.5px; font-weight: 700; color: var(--ink-soft); }
 .arc-list__score { margin-left: auto; font-weight: 800; font-variant-numeric: tabular-nums; }
@@ -119,7 +119,7 @@ span.arc-list__item { cursor: default; }
 .arc-boss__score { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 13px; font-weight: 600; color: var(--ink); }
 .arc-boss__plan { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
 .arc-boss__plan li { padding: 8px 12px; border-radius: 12px; border: 1px solid var(--border); font-size: 13px; }
-.arc-timer { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px; border-radius: 16px; border: 1px solid var(--border); }
+.arc-timer { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px; border-radius: 12px; border: 1px solid var(--border); }
 .arc-timer__clock { font-size: 40px; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
 .arc-timer__sub { font-size: 12px; font-weight: 600; color: var(--ink-soft); }
 .arc-timer__row { display: flex; gap: 8px; }
@@ -134,7 +134,7 @@ span.arc-list__item { cursor: default; }
 a.arc-pill { text-decoration: none; }
 a.arc-pill:hover { color: #fff; }
 a.arc-pill.is-done:hover { color: #a9f0e0; }
-.arc-board { margin-bottom: 14px; padding: 12px 14px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border); }
+.arc-board { margin-bottom: 14px; padding: 12px 14px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); }
 .arc-board header { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 6px; font-size: 12px; color: var(--ink-soft); }
 .arc-board header b { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--ink); }
 .arc-board ol { margin: 0; padding: 0; list-style: none; }
@@ -152,7 +152,7 @@ a.arc-pill.is-done:hover { color: #a9f0e0; }
 
 /* Wrapped */
 .arc-wrapped { display: flex; flex-direction: column; gap: 14px; }
-.arc-wrapped__hero { padding: 22px 18px; border-radius: 22px; color: #fff; text-align: center; background: linear-gradient(160deg, #05070d 0%, #0e1a2b 55%, #1f3b5c 100%); }
+.arc-wrapped__hero { padding: 22px 18px; border-radius: 14px; color: #fff; text-align: center; background: linear-gradient(160deg, #05070d 0%, #0e1a2b 55%, #1f3b5c 100%); }
 .arc-wrapped__hero span { font-size: 11px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #a9cfff; }
 .arc-wrapped__hero h2 { margin: 6px 0 4px; font-size: 32px; font-weight: 800; line-height: 1.05; color: #fff; }
 .arc-wrapped__hero p { margin: 0; font-size: 13px; line-height: 1.45; color: rgba(255, 255, 255, 0.78); }

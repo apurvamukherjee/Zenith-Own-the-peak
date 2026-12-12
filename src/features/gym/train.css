@@ -4,7 +4,7 @@
 .tr-hero__quote { width: 36px; height: 36px; margin: -6px -6px -6px 0; display: grid; place-items: center; border-radius: 12px; color: inherit; background: rgba(255, 255, 255, 0.12); }
 .z-hero:not(.z-hero--ember) .tr-hero__quote { background: color-mix(in srgb, var(--ink) 7%, transparent); }
 .tr-hero__row { display: flex; align-items: center; gap: 14px; }
-.tr-hero__row .z-hero__title { font-size: 28px; }
+.tr-hero__row .z-hero__title { font-size: 40px; }
 .tr-hero__pct { font-size: 15px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .tr-hero__bar { display: flex; align-items: center; gap: 10px; margin-top: 14px; }
 .tr-hero__all { display: inline-flex; align-items: center; gap: 4px; min-height: 34px; padding: 0 12px; border: 0; border-radius: 999px; cursor: pointer; font: inherit; font-size: 12px; font-weight: 800; color: #1a0509; background: #fff; }
@@ -23,10 +23,10 @@
 .xb.is-done::before { background: var(--ink-soft); opacity: 0.4; }
 .xb.is-done .xb-head, .xb.is-done .xb-ticks { opacity: 0.55; }
 .xb-head { display: flex; align-items: flex-start; gap: 10px; }
-.xb-no { flex-shrink: 0; min-width: 30px; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 26px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: transparent; -webkit-text-stroke: 1px var(--ink-soft); }
+.xb-no { flex-shrink: 0; min-width: 30px; font-family: var(--font-display); font-stretch: 80%; font-size: 26px; line-height: 1; font-weight: 800; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: transparent; -webkit-text-stroke: 1px var(--ink-soft); }
 .xb-letter { flex-shrink: 0; width: 24px; height: 24px; display: grid; place-items: center; border-radius: 6px; font-size: 12px; font-weight: 900; color: #fff; background: var(--accent); }
 .xb-title { flex: 1; min-width: 0; }
-.xb-title h3 { margin: 0; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 16px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); }
+.xb-title h3 { margin: 0; font-family: var(--font-display); font-stretch: 80%; font-size: 16px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.2; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink); }
 .xb-meta { display: flex; align-items: center; gap: 5px; margin-top: 3px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .xb-all { flex-shrink: 0; margin: -2px -4px 0 0; color: var(--ink-soft) !important; }
 .xb-cue { margin: 8px 0 0; padding-left: 10px; border-left: 2px solid var(--border); font-size: 12px; font-style: italic; color: var(--ink-soft); }
@@ -47,7 +47,7 @@
 .st-row.is-active { background: color-mix(in srgb, var(--accent) 7%, var(--surface)); box-shadow: inset 2px 0 0 var(--accent); }
 .st-idx { display: grid; place-items: center; font-size: 13px; font-weight: 800; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
 .st-row.is-active .st-idx { color: var(--accent); }
-.st-cell { position: relative; height: 40px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); color: var(--ink); font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; cursor: pointer; }
+.st-cell { position: relative; height: 40px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface-2); color: var(--ink); font-family: var(--font-display); font-stretch: 80%; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; cursor: pointer; }
 .st-cell:active { transform: scale(0.97); }
 .st-cell--done { border-color: transparent; background: transparent; }
 .st-drop { margin-left: 2px; font-size: 10px; font-weight: 900; color: var(--accent); }
@@ -67,7 +67,7 @@
 .st-undo { margin-left: 6px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 800; cursor: pointer; }
 
 /* ---- Set sheet ---- */
-.ss-title { display: flex; align-items: baseline; gap: 10px; min-width: 0; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; }
+.ss-title { display: flex; align-items: baseline; gap: 10px; min-width: 0; font-family: var(--font-display); font-stretch: 80%; font-weight: 800; }
 .ss-title__set { flex-shrink: 0; font-size: 11px; font-weight: 900; letter-spacing: 0.14em; color: var(--accent); }
 .ss { display: flex; flex-direction: column; gap: 14px; padding-top: 6px; }
 .ss-ghost { display: flex; align-items: center; gap: 6px; padding: 10px 12px; border: 1px dashed var(--border); border-radius: 10px; background: none; color: var(--ink-soft); font: inherit; font-size: 13px; cursor: pointer; text-align: left; }
@@ -76,7 +76,7 @@
 .ss-field__label { font-size: 10px; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
 .ss-field__value { display: flex; align-items: baseline; justify-content: center; gap: 4px; }
 .ss-num { width: 100% !important; max-width: 220px; background: transparent !important; }
-.ss-num input { height: 72px !important; padding: 0 !important; text-align: center !important; font-family: "Plus Jakarta Sans", Inter, sans-serif !important; font-size: 60px !important; font-weight: 800 !important; letter-spacing: -0.05em; font-variant-numeric: tabular-nums; color: var(--ink) !important; }
+.ss-num input { height: 72px !important; padding: 0 !important; text-align: center !important; font-family: var(--font-display) !important; font-stretch: 80%; font-size: 60px !important; font-weight: 800 !important; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--ink) !important; }
 .ss-unit { font-size: 16px; font-weight: 800; color: var(--ink-soft); }
 .ss-steps { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 6px; }
 .ss-step { min-height: 46px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface-2); color: var(--ink); font: inherit; font-size: 16px; font-weight: 800; font-variant-numeric: tabular-nums; cursor: pointer; }
@@ -103,7 +103,7 @@
 /* ---- Hero stats ---- */
 .tr-stats { flex: 1; display: grid; grid-template-columns: repeat(3, auto); justify-content: start; gap: 22px; }
 .tr-stats > div { display: flex; flex-direction: column; gap: 1px; }
-.tr-stats b { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 26px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+.tr-stats b { font-family: var(--font-display); font-stretch: 80%; font-size: 26px; line-height: 1; font-weight: 800; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
 .tr-stats b small { margin-left: 1px; font-size: 13px; font-weight: 700; letter-spacing: 0; opacity: 0.65; }
 .tr-stats span { font-size: 10px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; opacity: 0.7; }
 
@@ -123,7 +123,7 @@
 .rd { position: fixed; z-index: 46; bottom: calc(var(--nav-offset) + 8px); left: max(16px, calc(50vw - var(--col-half) + 16px)); right: max(84px, calc(50vw - var(--col-half) + 84px)); overflow: hidden; padding: 10px 10px 10px 14px; display: flex; align-items: center; gap: 10px; border: 1px solid var(--border); border-radius: 14px; background: color-mix(in srgb, var(--surface) 92%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
 .rd-bar { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--accent); transform-origin: left; transition: transform 0.25s linear; }
 .rd-main { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; }
-.rd-time { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 30px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: var(--ink); }
+.rd-time { font-family: var(--font-display); font-stretch: 80%; font-size: 30px; line-height: 1; font-weight: 800; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--ink); }
 .rd.is-urgent .rd-time { color: var(--accent); }
 .rd-info { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .rd-label { font-size: 10px; font-weight: 900; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
@@ -167,12 +167,12 @@
 /* ---- Session summary ---- */
 .sm { margin-top: 16px; padding: 18px 16px 14px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); box-shadow: inset 0 3px 0 var(--accent); }
 .sm-eyebrow { font-size: 10px; font-weight: 900; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
-.sm-title { margin: 2px 0 14px; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+.sm-title { margin: 2px 0 14px; font-family: var(--font-display); font-stretch: 80%; font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
 .sm-grid { display: grid; grid-template-columns: repeat(2, 1fr); border: 1px solid var(--border); border-radius: 10px; }
 .sm-grid > div { display: flex; flex-direction: column; gap: 3px; padding: 12px; }
 .sm-grid > div:nth-child(odd) { border-right: 1px solid var(--border); }
 .sm-grid > div:nth-child(-n+2) { border-bottom: 1px solid var(--border); }
-.sm-grid b { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 28px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; color: var(--ink); }
+.sm-grid b { font-family: var(--font-display); font-stretch: 80%; font-size: 28px; line-height: 1; font-weight: 800; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; color: var(--ink); }
 .sm-grid b small { margin-left: 2px; font-size: 13px; font-weight: 700; letter-spacing: 0; color: var(--ink-soft); }
 .sm-grid span { font-size: 10px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
 .sm-grid em { display: inline-flex; align-items: center; gap: 2px; font-style: normal; }

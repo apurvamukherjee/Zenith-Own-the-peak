@@ -112,7 +112,7 @@ export function QuickBackfillBar({ date, defaultDayId }: Props) {
 function BackfillChip({ icon, label, active, onClick }: { icon: React.ReactNode; label: string; active?: boolean; onClick: () => void }) {
   return (
     <button onClick={onClick} style={{
-      display: "flex", alignItems: "center", gap: 6, padding: "6px 12px", borderRadius: 20,
+      display: "flex", alignItems: "center", gap: 6, padding: "6px 12px", borderRadius: 14,
       border: `1px solid ${active ? "var(--accent)" : "var(--border)"}`,
       background: active ? "var(--ember-inner)" : "var(--bg)",
       color: "var(--ink)", fontSize: 12, fontWeight: 600, cursor: "pointer", flex: 1, justifyContent: "center",

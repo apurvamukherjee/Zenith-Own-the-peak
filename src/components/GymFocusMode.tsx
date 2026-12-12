@@ -85,7 +85,7 @@ function pickRandom(arr: string[]): string {
 // fill, blurred backdrop, a hairline highlight border, so the accent glows
 // through whatever's behind it instead of sitting as an opaque block.
 const glassCtaStyle: CSSProperties = {
-  width: "100%", padding: "16px 0", borderRadius: 16,
+  width: "100%", padding: "16px 0", borderRadius: 12,
   border: "1px solid rgba(255,255,255,0.22)",
   background: "rgba(255,39,64,0.28)",
   backdropFilter: "blur(18px)",
@@ -316,7 +316,7 @@ export function GymFocusMode({
               </button>
 
               <div style={{
-                fontFamily: '"Cinzel", serif', fontWeight: 700, fontSize: 12,
+                fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 12,
                 letterSpacing: "0.2em", textTransform: "uppercase", color: "var(--ink-soft)", marginBottom: 16,
               }}>
                 {dayName}
@@ -381,7 +381,7 @@ function LockInGate({ quote, dayName, onLockIn, onSkip, reducedMotion }: {
       </button>
       <TbSkull size={32} style={{ color: "var(--accent)", marginBottom: 14 }} />
       <div style={{
-        fontFamily: '"Cinzel", serif', fontWeight: 700, fontSize: 12,
+        fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 12,
         letterSpacing: "0.25em", textTransform: "uppercase", color: "var(--ink-soft)", marginBottom: 18,
       }}>
         Focus mode · {dayName}
@@ -406,7 +406,7 @@ function QuitShameGate({ quote, remaining, onKeepGoing, onQuitAnyway, reducedMot
       style={{ display: "flex", flexDirection: "column", alignItems: "center", textAlign: "center", maxWidth: 340 }}
     >
       <div style={{
-        fontFamily: '"Cinzel", serif', fontWeight: 700, fontSize: 12,
+        fontFamily: "var(--font-display)", fontWeight: 700, fontSize: 12,
         letterSpacing: "0.25em", textTransform: "uppercase", color: "var(--accent)", marginBottom: 18,
       }}>
         Wait.

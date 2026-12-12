@@ -1,8 +1,8 @@
 import type { ReactNode } from "react";
 
 // The large page title used across every feature page. The eyebrow is set in
-// Cinzel via `.gothic-eyebrow` — the splash wordmark's font — so each page
-// carries the gothic mood forward. Sticky + glass so it stays as context
+// condensed Archivo via `.gothic-eyebrow` (Redline type system) — so each page
+// carries the same voice forward. Sticky + glass so it stays as context
 // while the page scrolls under it; AppBar fades in a small copy once it's gone.
 export function SectionTitle({ eyebrow, title, right }: {
   eyebrow?: string; title: string; right?: ReactNode;

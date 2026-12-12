@@ -3,7 +3,7 @@
 .hb2-hero__count small { font-size: 13px; color: var(--ink-soft); }
 .hb2-list { display: flex; flex-direction: column; gap: 10px; }
 .hb2-card {
-  display: flex; align-items: center; gap: 12px; padding: 12px 10px 12px 12px; border-radius: 20px;
+  display: flex; align-items: center; gap: 12px; padding: 12px 10px 12px 12px; border-radius: 14px;
   background: linear-gradient(135deg, color-mix(in srgb, var(--c) 7%, var(--surface)), var(--surface));
   border: 1px solid color-mix(in srgb, var(--c) 18%, var(--border));
   box-shadow: 0 12px 26px -22px rgba(0, 0, 0, 0.7);

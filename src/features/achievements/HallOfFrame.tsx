@@ -47,7 +47,7 @@ function BadgeCard({ v, index }: { v: AchievementView; index: number }) {
       transition={{ delay: Math.min(index * 0.025, 0.35), type: "spring", stiffness: 260, damping: 24 }}
       whileTap={{ scale: 0.97 }}
       style={{
-        position: "relative", borderRadius: 18, padding: 14, overflow: "hidden",
+        position: "relative", borderRadius: 12, padding: 14, overflow: "hidden",
         background: "var(--surface)",
         border: `1px solid ${unlocked ? tier.ring : "var(--border)"}`,
         boxShadow: unlocked ? `0 6px 26px ${tier.glow}` : "none",

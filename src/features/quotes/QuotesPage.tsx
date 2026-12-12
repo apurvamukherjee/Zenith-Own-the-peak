@@ -86,7 +86,7 @@ export function QuotesPage() {
                   exit={{ opacity: 0, x: dir > 0 ? -60 : 60 }}
                   transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
                   style={{
-                    position: "absolute", inset: 0, borderRadius: 28,
+                    position: "absolute", inset: 0, borderRadius: 14,
                     background: `radial-gradient(120% 90% at 0% 0%, color-mix(in srgb, ${CATEGORY_META[current.category].color} 16%, transparent), transparent 60%), linear-gradient(180deg, var(--surface-2), var(--surface))`,
                     border: `1px solid color-mix(in srgb, ${CATEGORY_META[current.category].color} 22%, var(--border))`,
                     boxShadow: "0 28px 54px -32px rgba(0,0,0,0.8)",

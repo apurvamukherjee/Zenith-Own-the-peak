@@ -156,12 +156,32 @@ go looking:
 
 Two layers — both required when adding UI:
 
-1. **CSS variables** (`index.css`): `:root` = light, `[data-theme="dark"]` = gothic.
+1. **CSS variables** (`index.css`): `:root` = light, `[data-theme="dark"]` = Redline dark.
    Use `var(--accent)`, `var(--border)`, etc. in style props.
 2. **useTokens()** (`theme.ts` → `TOKENS`): concrete hexes for recharts `stroke`/`fill`
    and antd `<Progress strokeColor>`. CSS vars don't resolve in SVG attributes.
 
 Rule: style prop → CSS var. SVG/Progress attribute → `useTokens()`.
+
+### Redline design system (replaces the gothic skin)
+
+- **Palette (dark):** carbon black `--bg #050506`, neutral graphite surfaces
+  (`--surface #101013`, `-2 #17171b`, `-3 #1f1f24`), `--border #232329`.
+  Redline red `--accent #ff2a3c`, ember orange `--teal #ff6a1f` (second stop
+  of heat gradients), `--gold #ffb02e`, and **volt** `--volt`/`--success
+  #c8ff2e` for done / PR / win states. No warm tint on neutrals.
+- **Type:** Inter for body; **Archivo** (variable weight + width, one file in
+  `public/fonts/`) for all display text via `var(--font-display)`. Display
+  text runs condensed (`font-stretch` ~72–86%) and heavy (800–900); page
+  titles, hero titles and eyebrows are uppercase. The splash wordmark uses the
+  expanded end (`.gothic` → 125%). Never hard-code a font name — use the var.
+- **Shape:** cards/tiles/lists 14px, buttons/inputs 10px, chips/pills 6–8px.
+  No new 20px+ radii.
+- **Signature mark:** a short slanted red slab (`skewX`) — on every section
+  eyebrow (`.z-section-title__eyebrow::before`), on the top edge of every
+  `<Hero>` (`.z-hero::before`, takes `--hc`), and as the active-tab bar in the
+  dock. Heroes carry a static diagonal speed-stripe texture.
+- Primary buttons (`.ant-btn-primary`, `.z-btn--solid`) are condensed caps.
 
 ## Critical conventions
 
@@ -219,7 +239,7 @@ Full instructions in `DEPLOYMENT.md`. Short version:
 ## Non-negotiables
 
 - Fully local-first: zero configuration required, cloud sync is additive.
-- Gothic dark is the default and primary identity.
+- Redline dark (carbon black + redline red) is the default and primary identity.
 - Brand: **Zenith**, **"Own the peak"**, **"by Apurva"** — keep all in sync.
 - Git: no `Co-Authored-By` or `Claude-Session` trailers in commit messages, and
   no AI attribution lines in PR titles or bodies. Commits are authored by Apurva alone.

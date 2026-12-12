@@ -101,7 +101,7 @@ export function PRCelebration() {
             transition={{ duration: DURATION_MS / 1000, times: [0, 0.18, 0.75, 1] }}
             style={{
               position: "relative", zIndex: 2,
-              padding: "16px 22px", borderRadius: 18,
+              padding: "16px 22px", borderRadius: 12,
               background: "linear-gradient(135deg,#0d0709,#241014)",
               border: "1px solid var(--gold)",
               boxShadow: "0 12px 40px rgba(246,185,59,0.35)",

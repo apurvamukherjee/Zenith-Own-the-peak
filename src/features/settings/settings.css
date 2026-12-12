@@ -11,10 +11,10 @@
 .zs-noresult button { padding: 0; border: 0; background: none; font: inherit; font-weight: 700; color: var(--accent); cursor: pointer; }
 
 /* ---------- Overview ---------------------------------------------------- */
-.zs-profile { display: block; width: 100%; margin-top: 12px; padding: 0; border: 0; background: none; text-align: left; font: inherit; color: inherit; cursor: pointer; border-radius: 28px; }
+.zs-profile { display: block; width: 100%; margin-top: 12px; padding: 0; border: 0; background: none; text-align: left; font: inherit; color: inherit; cursor: pointer; border-radius: 14px; }
 .zs-profile__hero { padding: 14px 16px; }
 .zs-profile__row { display: flex; align-items: center; gap: 14px; }
-.zs-profile__row .ant-avatar { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: 24px; }
+.zs-profile__row .ant-avatar { font-family: var(--font-display); font-stretch: 80%; font-weight: 800; font-size: 24px; }
 .zs-profile__text { flex: 1; min-width: 0; }
 .zs-profile__name { font-size: 20px; font-weight: 800; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .zs-profile__meta { font-size: 12.5px; color: var(--ink-soft); margin-top: 2px; }
@@ -23,7 +23,7 @@
 .zs-profile__xp i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--accent), var(--gold)); }
 
 .zs-about { margin-top: 26px; text-align: center; font-size: 12px; color: var(--ink-soft); }
-.zs-about__brand { margin-top: 10px; font-family: "Cinzel", serif; font-weight: 800; letter-spacing: 0.12em; color: var(--ink); }
+.zs-about__brand { margin-top: 10px; font-family: var(--font-display); font-stretch: 80%; font-weight: 800; letter-spacing: 0.12em; color: var(--ink); }
 .zs-about__by { opacity: 0.7; margin-top: 2px; font-style: italic; }
 .zs-about__count { opacity: 0.45; margin-top: 8px; font-size: 11px; }
 
@@ -33,7 +33,7 @@
 /* ---------- Target dials ------------------------------------------------ */
 .zs-dials { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 10px; }
 .zs-dial {
-  padding: 12px 14px 4px; border-radius: 20px; background: var(--surface); border: 1px solid var(--border);
+  padding: 12px 14px 4px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border);
   box-shadow: 0 12px 26px -24px rgba(0, 0, 0, 0.7);
 }
 .zs-dial__head { display: flex; align-items: center; gap: 8px; }
@@ -42,7 +42,7 @@
 .zs-dial__main { display: flex; align-items: center; gap: 10px; margin: 10px 0 2px; }
 .zs-dial__value {
   position: relative; flex: 1; height: 38px; overflow: hidden; display: grid; place-items: center;
-  font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 28px; font-weight: 800; letter-spacing: -0.02em;
+  font-family: var(--font-display); font-stretch: 80%; font-size: 28px; font-weight: 800; letter-spacing: -0.02em;
   font-variant-numeric: tabular-nums; color: var(--ink); white-space: nowrap;
 }
 .zs-dial__value > span { grid-area: 1 / 1; }
@@ -61,7 +61,7 @@
 .zs-slider .ant-slider-handle::after { box-shadow: 0 0 0 2px var(--c, var(--accent)) !important; }
 .zs-slider .ant-slider-rail { background: color-mix(in srgb, var(--ink) 10%, transparent) !important; }
 
-.zs-macro { grid-column: 1 / -1; padding: 14px; border-radius: 20px; background: color-mix(in srgb, var(--surface) 60%, transparent); border: 1px dashed var(--border); }
+.zs-macro { grid-column: 1 / -1; padding: 14px; border-radius: 14px; background: color-mix(in srgb, var(--surface) 60%, transparent); border: 1px dashed var(--border); }
 .zs-macro__bar { position: relative; display: flex; height: 12px; border-radius: 8px; overflow: hidden; background: color-mix(in srgb, var(--ink) 8%, transparent); }
 .zs-macro__bar i { display: block; height: 100%; }
 .zs-macro__bar i + i { box-shadow: inset 2px 0 0 var(--surface); }
@@ -75,7 +75,7 @@
 /* ---------- Appearance -------------------------------------------------- */
 .zs-themes { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .zs-theme {
-  padding: 8px; border-radius: 22px; cursor: pointer; font: inherit; color: inherit; text-align: left;
+  padding: 8px; border-radius: 14px; cursor: pointer; font: inherit; color: inherit; text-align: left;
   background: var(--surface); border: 1.5px solid var(--border);
   transition: border-color 0.2s, box-shadow 0.25s, transform 0.14s cubic-bezier(.22, 1, .36, 1);
 }
@@ -106,11 +106,11 @@
 .zs-swatch.is-on .zs-swatch__label { color: var(--ink); }
 
 .zs-wall { padding: 12px; }
-.zs-wall__frame { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 16px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--border); }
+.zs-wall__frame { position: relative; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 12px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--border); }
 .zs-wall__img { position: absolute; inset: -12px; background-size: cover; background-position: center; transition: filter 0.1s, opacity 0.1s; }
 .zs-wall__empty {
   position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
-  border: 1.5px dashed var(--border); border-radius: 16px; background: none; cursor: pointer;
+  border: 1.5px dashed var(--border); border-radius: 12px; background: none; cursor: pointer;
   font: inherit; font-size: 13px; font-weight: 700; color: var(--ink-soft);
 }
 .zs-wall__empty svg { color: var(--accent); }
@@ -126,7 +126,7 @@
 /* ---------- Profile ----------------------------------------------------- */
 .zs-idhero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 22px 16px 16px; }
 .zs-idhero__avatar { position: relative; padding: 0; border: 0; background: none; border-radius: 50%; cursor: pointer; }
-.zs-idhero__avatar .ant-avatar { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-size: 36px; }
+.zs-idhero__avatar .ant-avatar { font-family: var(--font-display); font-stretch: 80%; font-weight: 800; font-size: 36px; }
 .zs-idhero__cam {
   position: absolute; right: -2px; bottom: -2px; width: 32px; height: 32px; display: grid; place-items: center; border-radius: 50%;
   color: #fff; background: var(--accent); box-shadow: 0 0 0 3px var(--surface), 0 6px 14px -6px var(--ember-glow);
@@ -143,13 +143,13 @@
 
 /* ---------- Reminders / storage status ---------------------------------- */
 .zs-perm, .zs-storage {
-  display: flex; align-items: center; gap: 12px; margin-top: 4px; padding: 14px; border-radius: 20px;
+  display: flex; align-items: center; gap: 12px; margin-top: 4px; padding: 14px; border-radius: 14px;
   background: linear-gradient(135deg, color-mix(in srgb, var(--warn) 9%, var(--surface)), var(--surface));
   border: 1px solid color-mix(in srgb, var(--warn) 25%, var(--border));
 }
 .zs-perm.is-on { background: linear-gradient(135deg, color-mix(in srgb, var(--success) 9%, var(--surface)), var(--surface)); border-color: color-mix(in srgb, var(--success) 22%, var(--border)); }
 .zs-storage { background: var(--surface); border-color: var(--border); }
-.zs-perm__title { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 14.5px; font-weight: 800; }
+.zs-perm__title { font-family: var(--font-display); font-stretch: 80%; font-size: 14.5px; font-weight: 800; }
 .zs-perm__hint { margin-top: 2px; font-size: 12px; line-height: 1.4; color: var(--ink-soft); }
 .zs-reveal { overflow: hidden; }
 .zs-reveal__inner { display: flex; align-items: center; }
@@ -161,7 +161,7 @@
 
 /* ---------- Backup ---------------------------------------------------- */
 .zs-backup__head { display: flex; align-items: center; gap: 12px; }
-.zs-backup__title { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 19px; font-weight: 800; line-height: 1.2; }
+.zs-backup__title { font-family: var(--font-display); font-stretch: 80%; font-size: 19px; font-weight: 800; line-height: 1.2; }
 .zs-backup__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
 .zs-backup__stats > div {
   display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 10px 4px; border-radius: 14px;

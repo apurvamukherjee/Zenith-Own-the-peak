@@ -78,7 +78,7 @@ export function QuickLogFab() {
         onClick={() => setOpen(true)}
         style={{
           position: "fixed", bottom: "calc(var(--nav-offset) + 8px)", right: "max(16px, calc(50vw - var(--col-half) + 16px))", zIndex: 50,
-          width: 56, height: 56, borderRadius: 18, overflow: "hidden",
+          width: 56, height: 56, borderRadius: 12, overflow: "hidden",
           background: "var(--accent)", color: "#fff", border: "none",
           display: "flex", alignItems: "center", justifyContent: "center",
           boxShadow: "0 4px 20px rgba(255,39,64,0.35)", cursor: "pointer",
