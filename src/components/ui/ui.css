@@ -5,19 +5,19 @@
 /* ---------- Icon chip --------------------------------------------------- */
 /* Tint comes from an inherited/inline --c so a parent card can theme it. */
 .z-ico {
-  width: 32px; height: 32px; border-radius: 8px; flex-shrink: 0;
+  width: 28px; height: 28px; border-radius: 7px; flex-shrink: 0;
   display: inline-grid; place-items: center; color: var(--c, var(--accent));
   background: color-mix(in srgb, var(--c, var(--accent)) 15%, transparent);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c, var(--accent)) 28%, transparent);
 }
-.z-ico--sm { width: 27px; height: 27px; border-radius: 7px; }
-.z-ico--lg { width: 44px; height: 44px; border-radius: 11px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c, var(--accent)) 32%, transparent), 0 8px 20px -10px var(--c, var(--accent)); }
+.z-ico--sm { width: 24px; height: 24px; border-radius: 6px; }
+.z-ico--lg { width: 38px; height: 38px; border-radius: 9px; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--c, var(--accent)) 32%, transparent), 0 8px 20px -10px var(--c, var(--accent)); }
 .z-ico--solid { color: #fff; background: var(--c, var(--accent)); box-shadow: 0 6px 14px -8px var(--c, var(--accent)); }
 
 /* ---------- Buttons ----------------------------------------------------- */
 .z-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 0 16px;
-  border-radius: 10px; font: inherit; font-size: 13.5px; font-weight: 800; cursor: pointer; color: var(--ink);
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 38px; padding: 0 14px;
+  border-radius: 9px; font: inherit; font-size: 13px; font-weight: 800; cursor: pointer; color: var(--ink);
   background: color-mix(in srgb, var(--ink) 7%, transparent); border: 1px solid color-mix(in srgb, var(--ink) 11%, transparent);
   transition: transform 0.14s cubic-bezier(.22, 1, .36, 1), background 0.15s, opacity 0.15s;
   -webkit-tap-highlight-color: transparent; text-decoration: none; white-space: nowrap;
@@ -37,7 +37,7 @@
 /* ---------- Hero card --------------------------------------------------- */
 .z-hero {
   position: relative; overflow: hidden; isolation: isolate;
-  border-radius: 12px; padding: 16px;
+  border-radius: 12px; padding: 12px 13px;
   /* Redline hero: graphite slab, a hard diagonal speed-stripe texture and a
      heat bloom from the top-left. Stripes are a static gradient (no paint
      cost while idle). */
@@ -63,10 +63,10 @@
     0 24px 48px -24px rgba(0, 0, 0, 0.75), 0 6px 20px -10px var(--ember-glow);
 }
 .z-hero--ember .z-hero__sub, .z-hero--ember .gothic-eyebrow { color: rgba(255, 255, 255, 0.75); }
-.z-hero__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
-.z-hero__title { font-family: var(--font-display); font-stretch: 78%; font-size: 32px; font-weight: 900; line-height: 1; letter-spacing: -0.01em; text-transform: uppercase; margin: 4px 0 0; }
-.z-hero__sub { font-size: 12.5px; color: var(--ink-soft); line-height: 1.4; margin-top: 3px; }
-.z-hero__big { font-family: var(--font-display); font-stretch: 75%; font-weight: 900; font-size: 46px; line-height: 0.95; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.z-hero__head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; }
+.z-hero__title { font-family: var(--font-display); font-stretch: 76%; font-size: 28px; font-weight: 900; line-height: 0.95; letter-spacing: -0.01em; text-transform: uppercase; margin: 4px 0 0; }
+.z-hero__sub { font-size: 12px; color: var(--ink-soft); line-height: 1.4; margin-top: 3px; }
+.z-hero__big { font-family: var(--font-display); font-stretch: 75%; font-weight: 900; font-size: 42px; line-height: 0.9; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .z-hero__big small { font-size: 14px; font-weight: 700; letter-spacing: 0; color: var(--ink-soft); margin-left: 3px; }
 .z-hero--ember .z-hero__big small { color: rgba(255, 255, 255, 0.72); }
 
@@ -105,50 +105,50 @@
 /* ---------- Bento tile -------------------------------------------------- */
 .z-tile {
   position: relative; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; min-width: 0;
-  padding: 12px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); color: inherit;
+  padding: 10px 11px; border-radius: 12px; background: var(--surface); border: 1px solid var(--border); color: inherit;
   box-shadow: 0 12px 26px -22px rgba(0, 0, 0, 0.7);
 }
 .z-tile--press { cursor: pointer; transition: transform 0.16s cubic-bezier(.22, 1, .36, 1); }
 .z-tile--press:active { transform: scale(0.97); }
 .z-tile__head { display: flex; align-items: center; gap: 7px; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
-.z-tile__big { margin-top: auto; padding-top: 10px; display: flex; align-items: baseline; gap: 4px; min-width: 0; }
-.z-tile__big b { font-family: var(--font-display); font-stretch: 76%; font-size: 30px; font-weight: 900; letter-spacing: -0.01em; line-height: 1; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.z-tile__big { margin-top: auto; padding-top: 6px; display: flex; align-items: baseline; gap: 4px; min-width: 0; }
+.z-tile__big b { font-family: var(--font-display); font-stretch: 74%; font-size: 28px; font-weight: 900; letter-spacing: -0.01em; line-height: 0.95; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .z-tile__big small { font-size: 11.5px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
-.z-tile__foot { display: flex; align-items: center; gap: 4px; margin-top: 7px; font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.z-bento { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.z-tile__foot { display: flex; align-items: center; gap: 4px; margin-top: 5px; font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.z-bento { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
 .z-bento--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 
 /* ---------- Grouped list (settings-style) ------------------------------- */
 .z-list-title {
   display: flex; align-items: center; justify-content: space-between; gap: 8px;
-  margin: 20px 6px 8px; font-family: var(--font-display); font-stretch: 78%; font-size: 11.5px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft);
+  margin: 14px 4px 6px; font-family: var(--font-display); font-stretch: 78%; font-size: 11.5px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft);
 }
 .z-list-title:first-child { margin-top: 4px; }
 .z-list {
-  border-radius: 14px; overflow: hidden; background: var(--surface); border: 1px solid var(--border);
+  border-radius: 12px; overflow: hidden; background: var(--surface); border: 1px solid var(--border);
   box-shadow: 0 12px 26px -24px rgba(0, 0, 0, 0.7);
 }
-.z-list-foot { margin: 7px 8px 0; font-size: 11.5px; line-height: 1.45; color: var(--ink-soft); }
+.z-list-foot { margin: 5px 6px 0; font-size: 11.5px; line-height: 1.45; color: var(--ink-soft); }
 .z-row {
-  position: relative; display: flex; align-items: center; gap: 12px; width: 100%; min-height: 56px; padding: 10px 14px;
+  position: relative; display: flex; align-items: center; gap: 10px; width: 100%; min-height: 48px; padding: 7px 12px;
   background: none; border: 0; text-align: left; font: inherit; color: inherit; text-decoration: none;
   -webkit-tap-highlight-color: transparent; transition: background 0.15s;
 }
 .z-list > * { position: relative; }
-.z-list > * + *::before { content: ""; position: absolute; z-index: 1; top: 0; left: 58px; right: 0; height: 1px; background: var(--border); pointer-events: none; }
-.z-list > .z-row--noicon + *::before, .z-list > * + .z-row--noicon::before { left: 14px; }
+.z-list > * + *::before { content: ""; position: absolute; z-index: 1; top: 0; left: 50px; right: 0; height: 1px; background: var(--border); pointer-events: none; }
+.z-list > .z-row--noicon + *::before, .z-list > * + .z-row--noicon::before { left: 12px; }
 a.z-row, button.z-row, .z-row[role="button"] { cursor: pointer; }
 a.z-row:active, button.z-row:active, .z-row[role="button"]:active { background: color-mix(in srgb, var(--ink) 6%, transparent); }
 .z-row:hover { color: inherit; }
 .z-row__text { flex: 1; min-width: 0; }
-.z-row__label { font-size: 14.5px; font-weight: 600; line-height: 1.3; }
-.z-row__hint { margin-top: 1px; font-size: 12px; line-height: 1.38; color: var(--ink-soft); }
+.z-row__label { font-size: 14px; font-weight: 600; line-height: 1.3; }
+.z-row__hint { margin-top: 1px; font-size: 11.5px; line-height: 1.35; color: var(--ink-soft); }
 .z-row__value { max-width: 48%; font-size: 13px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-align: right; }
 .z-row__chev { flex-shrink: 0; color: var(--ink-soft); opacity: 0.5; }
 .z-row--danger .z-row__label { color: var(--danger); }
 [data-row].is-flash { animation: z-flash 1.8s ease-out; border-radius: 14px; }
 @keyframes z-flash { 0%, 35% { background: color-mix(in srgb, var(--accent) 20%, transparent); } 100% { background: transparent; } }
-.z-row__body { padding: 0 14px 14px 58px; }
+.z-row__body { padding: 0 12px 11px 50px; }
 
 /* ---------- Pills & stat chips ------------------------------------------ */
 .z-pill {
@@ -209,31 +209,31 @@ html[data-motion="reduce"] .z-bubbles, html[data-motion="reduce"] .z-ring-done, 
 html[data-motion="reduce"] .z-embers { display: none; }
 
 /* ---------- Page chrome ------------------------------------------------- */
-.z-page { padding: 4px 16px 24px; }
+.z-page { padding: 2px 12px 20px; }
 .z-section-title {
   position: sticky; top: 0; z-index: 5; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px;
-  margin-bottom: 14px; padding: 6px 0 10px;
+  margin-bottom: 8px; padding: 4px 0 8px;
   background: linear-gradient(var(--section-title-bg) 75%, transparent);
   -webkit-backdrop-filter: blur(14px) saturate(140%); backdrop-filter: blur(14px) saturate(140%);
   -webkit-mask-image: linear-gradient(#000 80%, transparent); mask-image: linear-gradient(#000 80%, transparent);
 }
 /* Full-bleed inside the standard page gutter only, where the math is known. */
-.z-page > .z-section-title { margin-inline: -16px; padding-inline: 16px; }
+.z-page > .z-section-title { margin-inline: -12px; padding-inline: 12px; }
 /* Redline page title: big condensed caps, tight leading. The eyebrow gets a
    slanted red slab (parallelogram) — the signature mark of the system. */
-.z-section-title h2 { margin: 4px 0 0; font-size: 34px; font-weight: 900; font-stretch: 74%; line-height: 0.98; letter-spacing: -0.005em; text-transform: uppercase; overflow-wrap: anywhere; }
+.z-section-title h2 { margin: 3px 0 0; font-size: 30px; font-weight: 900; font-stretch: 74%; line-height: 0.98; letter-spacing: -0.005em; text-transform: uppercase; overflow-wrap: anywhere; }
 .z-section-title__eyebrow { display: flex; align-items: center; gap: 8px; }
 .z-section-title__eyebrow::before { content: ""; width: 14px; height: 9px; background: var(--accent); transform: skewX(-24deg); box-shadow: 0 0 10px var(--ember-glow); }
 .z-section-title__right { flex-shrink: 0; display: flex; align-items: center; gap: 6px; }
 
 .z-appbar {
-  display: grid; grid-template-columns: 44px minmax(0, 1fr) 44px; align-items: center; gap: 8px;
-  height: 52px; padding: 0 10px;
+  display: grid; grid-template-columns: 40px minmax(0, 1fr) 40px; align-items: center; gap: 8px;
+  height: 46px; padding: 0 8px;
   background: var(--nav-bg); transition: box-shadow 0.25s;
 }
 .z-appbar.is-scrolled { box-shadow: 0 1px 0 var(--border), 0 10px 24px -20px rgba(0, 0, 0, 0.8); }
 .z-appbar__back {
-  width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; cursor: pointer;
+  width: 38px; height: 38px; border-radius: 9px; display: grid; place-items: center; cursor: pointer;
   color: var(--ink); background: color-mix(in srgb, var(--ink) 7%, transparent);
   border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
 }
@@ -244,20 +244,20 @@ html[data-motion="reduce"] .z-embers { display: none; }
 }
 .z-appbar.is-scrolled .z-appbar__title { opacity: 1; transform: none; }
 
-.z-navstrip { display: flex; gap: 7px; overflow-x: auto; scrollbar-width: none; padding: 2px 16px 10px; }
+.z-navstrip { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding: 2px 12px 8px; }
 .z-navstrip::-webkit-scrollbar { display: none; }
 .z-navstrip__chip {
-  flex-shrink: 0; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 13px 0 10px;
-  border-radius: 10px; font-size: 13px; font-weight: 700; white-space: nowrap; color: var(--ink-soft);
+  flex-shrink: 0; display: inline-flex; align-items: center; gap: 5px; min-height: 32px; padding: 0 11px 0 9px;
+  border-radius: 8px; font-size: 12.5px; font-weight: 700; white-space: nowrap; color: var(--ink-soft);
   background: var(--surface); border: 1px solid var(--border); transition: transform 0.14s;
 }
 .z-navstrip__chip svg { color: var(--c); }
 .z-navstrip__chip:hover { color: var(--ink); }
 .z-navstrip__chip:active { transform: scale(0.94); }
 
-.z-empty { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 32px 16px; text-align: center; color: var(--ink-soft); }
+.z-empty { display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 22px 14px; text-align: center; color: var(--ink-soft); }
 .z-empty__icon {
-  width: 84px; height: 84px; margin-bottom: 6px; border-radius: 12px; display: grid; place-items: center; color: var(--accent);
+  width: 68px; height: 68px; margin-bottom: 4px; border-radius: 12px; display: grid; place-items: center; color: var(--accent);
   background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--accent) 20%, transparent), color-mix(in srgb, var(--accent) 6%, transparent));
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 25%, transparent), 0 16px 34px -18px var(--ember-glow);
 }
@@ -267,10 +267,10 @@ html[data-motion="reduce"] .z-embers { display: none; }
 
 .z-pill.is-good { --c: var(--success); }
 .z-pill.is-bad { --c: var(--danger); }
-.z-stat { min-height: 104px; }
+.z-stat { min-height: 88px; }
 
 .z-coach {
-  position: relative; display: flex; align-items: flex-start; gap: 10px; margin: 0 0 14px; padding: 10px 6px 10px 12px;
+  position: relative; display: flex; align-items: flex-start; gap: 9px; margin: 0 0 10px; padding: 8px 6px 8px 11px;
   border-radius: 12px; color: var(--ink); background: var(--surface);
   border: 1px solid var(--border); border-left: 3px solid var(--accent);
 }
@@ -289,16 +289,16 @@ html[data-motion="reduce"] .z-embers { display: none; }
 /* Doubled class beats antd's :where()-scoped single class without
    !important, so per-instance inline styles (hero gradients) still win. */
 .ant-card.ant-card {
-  border-radius: 14px; border: 1px solid var(--border); background: var(--surface);
+  border-radius: 12px; border: 1px solid var(--border); background: var(--surface);
   box-shadow: 0 12px 26px -22px rgba(0, 0, 0, 0.7);
 }
-.ant-card.ant-card > .ant-card-head { min-height: 48px; border-bottom: 1px solid var(--border); padding: 0 16px; }
+.ant-card.ant-card > .ant-card-head { min-height: 42px; border-bottom: 1px solid var(--border); padding: 0 13px; }
 .ant-card.ant-card > .ant-card-head .ant-card-head-title {
-  display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-stretch: 80%; font-weight: 900; font-size: 15px; letter-spacing: 0.04em; text-transform: uppercase;
+  display: flex; align-items: center; gap: 8px; font-family: var(--font-display); font-stretch: 80%; font-weight: 900; font-size: 14px; letter-spacing: 0.05em; text-transform: uppercase;
 }
 .ant-card.ant-card > .ant-card-head .ant-card-head-title svg { color: var(--accent); flex-shrink: 0; }
-.ant-card.ant-card > .ant-card-body { padding: 14px 16px; }
-.ant-card-small.ant-card > .ant-card-body { padding: 12px 14px; }
+.ant-card.ant-card > .ant-card-body { padding: 11px 13px; }
+.ant-card-small.ant-card > .ant-card-body { padding: 9px 11px; }
 
 /* ---------- Redline signature marks ------------------------------------- */
 /* A short slanted slab on the top edge of every hero — the same mark as the
@@ -317,3 +317,100 @@ html[data-motion="reduce"] .z-embers { display: none; }
 
 /* Pills and chips: squared, condensed caps — no soft capsules. */
 .z-pill, .z-chip { font-family: var(--font-display); font-stretch: 82%; letter-spacing: 0.05em; text-transform: uppercase; }
+
+/* ---------- Redline compact: HUD layer ---------------------------------- */
+/* Denser screens need structure the eye can find fast, so every surface
+   gets the same instrument-panel cues: lit corner brackets, a racing
+   chevron on heroes, a red rule under page titles, chamfered primaries.
+   All static paint — no animation, no filter, nothing on the compositor. */
+
+/* App backdrop: a faint drafting grid fading out under a red horizon at the
+   top of the screen. Painted once on .app-root (no fixed attachment, which
+   repaints on scroll in Android WebViews). Wallpapers replace it. */
+.app-root:not([data-wallpaper]) {
+  background:
+    radial-gradient(120% 42% at 50% -8%, color-mix(in srgb, var(--accent) 13%, transparent), transparent 70%),
+    linear-gradient(color-mix(in srgb, var(--ink) 3.2%, transparent) 1px, transparent 1px) 0 0 / 100% 28px,
+    linear-gradient(90deg, color-mix(in srgb, var(--ink) 3.2%, transparent) 1px, transparent 1px) 0 0 / 28px 100%,
+    var(--bg) !important;
+}
+:root:not([data-theme="dark"]) .app-root:not([data-wallpaper]) {
+  background:
+    radial-gradient(120% 42% at 50% -8%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 70%),
+    linear-gradient(color-mix(in srgb, var(--ink) 4%, transparent) 1px, transparent 1px) 0 0 / 100% 28px,
+    linear-gradient(90deg, color-mix(in srgb, var(--ink) 4%, transparent) 1px, transparent 1px) 0 0 / 28px 100%,
+    var(--bg) !important;
+}
+
+/* Corner brackets: top-left and bottom-right corners lit in a thin ink line,
+   like the frame marks on a camera viewfinder. Neutral ink, so red stays a
+   signal. Follows the card's own radius. */
+.z-tile, .hb-tile, .z-list, .hb-agenda, .hb-move, .z-card { position: relative; }
+.z-tile::before, .hb-tile::before, .z-list::before, .hb-agenda::before, .hb-move::before, .z-card::before,
+.z-tile::after, .hb-tile::after, .z-list::after, .hb-agenda::after, .hb-move::after, .z-card::after {
+  content: ""; position: absolute; z-index: 2; width: 14px; height: 14px; pointer-events: none;
+  border: 0 solid color-mix(in srgb, var(--ink) 34%, transparent);
+}
+.z-tile::before, .hb-tile::before, .z-list::before, .hb-agenda::before, .hb-move::before, .z-card::before {
+  top: 0; left: 0; border-top-width: 1.5px; border-left-width: 1.5px; border-top-left-radius: 11px;
+}
+.z-tile::after, .hb-tile::after, .z-list::after, .hb-agenda::after, .hb-move::after, .z-card::after {
+  right: 0; bottom: 0; border-bottom-width: 1.5px; border-right-width: 1.5px; border-bottom-right-radius: 11px;
+}
+/* Move cards carry their own tint; their brackets take it. */
+.hb-move::before, .hb-move::after { border-color: color-mix(in srgb, var(--c) 70%, transparent); }
+/* Pressed: brackets flare red with the edge ring. */
+.z-tile--press:active::before, .z-tile--press:active::after,
+.hb-tile:active::before, .hb-tile:active::after { border-color: var(--accent); }
+
+/* Racing chevrons in the top-right of every hero, in its own tint. */
+.z-hero {
+  background-image:
+    repeating-linear-gradient(118deg, color-mix(in srgb, var(--hc, var(--accent)) 60%, transparent) 0 3px, transparent 3px 7px),
+    repeating-linear-gradient(118deg, transparent 0 18px, color-mix(in srgb, var(--ink) 2.6%, transparent) 18px 19px),
+    radial-gradient(130% 100% at 0% 0%, color-mix(in srgb, var(--hc, var(--accent)) 16%, transparent) 0%, transparent 55%),
+    linear-gradient(180deg, var(--surface-2), var(--surface));
+  background-size: 36px 8px, auto, auto, auto;
+  background-position: right 13px top 13px, 0 0, 0 0, 0 0;
+  background-repeat: no-repeat, repeat, no-repeat, no-repeat;
+}
+.z-hero--ember {
+  background-image:
+    repeating-linear-gradient(118deg, rgba(255, 255, 255, 0.7) 0 3px, transparent 3px 7px),
+    repeating-linear-gradient(118deg, transparent 0 16px, rgba(255, 255, 255, 0.06) 16px 17px),
+    linear-gradient(118deg, transparent 58%, rgba(0, 0, 0, 0.32) 58%),
+    var(--hero);
+  background-size: 36px 8px, auto, auto, auto;
+  background-position: right 13px top 13px, 0 0, 0 0, 0 0;
+  background-repeat: no-repeat, repeat, no-repeat, no-repeat;
+}
+/* Heroes whose head row has controls on the right hide the chevrons. */
+.z-hero:has(.z-hero__head > :nth-child(2)) { background-size: 0 0, auto, auto, auto; }
+
+/* Page titles: a red rule that runs out from under the title and fades. */
+.z-section-title > :first-child { position: relative; padding-bottom: 6px; }
+.z-section-title > :first-child::after {
+  content: ""; position: absolute; left: 0; bottom: 0; width: min(160px, 70%); height: 2px;
+  background: linear-gradient(90deg, var(--accent) 0 22px, color-mix(in srgb, var(--accent) 35%, transparent) 22px, transparent);
+}
+
+/* Primary buttons: a chamfered bottom-right corner — the cut that makes them
+   read as hardware, not a web button. clip-path drops the outer glow, so
+   the glow moves inside as a top highlight. */
+.z-btn--solid, .ant-btn.ant-btn-primary:not(.ant-btn-circle):not(.ant-btn-icon-only) {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28), inset 0 -2px 0 rgba(0, 0, 0, 0.18);
+}
+
+/* Big numerals: a hair of extra condensing at the largest sizes so more
+   digits fit in a compact tile without wrapping. */
+.z-hero__big, .z-tile__big b, .hb-tile__big .display { font-feature-settings: "tnum" 1, "ss01" 1; }
+
+/* List rows press into a red left edge — quick, readable feedback. */
+a.z-row:active, button.z-row:active, .z-row[role="button"]:active {
+  box-shadow: inset 2px 0 0 var(--accent);
+}
+
+@media (prefers-contrast: more) {
+  .app-root:not([data-wallpaper]) { background: var(--bg) !important; }
+}
