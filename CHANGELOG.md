@@ -10,6 +10,8 @@ attached to each [GitHub Release](https://github.com/apurvamukherjee/Zenith-Own-
 ### Changed
 - New **Redline** look across the whole app: carbon-black neutral surfaces, a hotter redline red, volt-lime for completed goals, and condensed heavy Archivo display type for titles and numbers.
 - Sharper shapes (14px cards, 10px controls, squared chips), a slanted red slab mark on every section title and hero, diagonal speed-stripe heroes, and a tachometer-style bar on the active tab.
+- Compact Redline: tighter gutters, spacing, rows, tiles, dock and inputs so more fits on one screen, with bigger condensed numbers.
+- Instrument-panel details: corner brackets on cards, racing chevrons on heroes, a red rule under page titles, chamfered primary buttons and a faint grid backdrop.
 - Fonts: Archivo (one variable file covering every weight and width) replaces Plus Jakarta Sans and Cinzel in the app. The old files stay in `public/fonts/` for the cinematic title cards.
 
 ## [1.5.0] - 2026-11-04

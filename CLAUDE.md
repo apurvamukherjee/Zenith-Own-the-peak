@@ -175,13 +175,24 @@ Rule: style prop → CSS var. SVG/Progress attribute → `useTokens()`.
   text runs condensed (`font-stretch` ~72–86%) and heavy (800–900); page
   titles, hero titles and eyebrows are uppercase. The splash wordmark uses the
   expanded end (`.gothic` → 125%). Never hard-code a font name — use the var.
-- **Shape:** cards/tiles/lists 14px, buttons/inputs 10px, chips/pills 6–8px.
-  No new 20px+ radii.
+- **Shape:** cards/tiles/lists 12px, buttons 9px, inputs 10px, chips/pills
+  6–8px. No new 20px+ radii.
+- **Density (compact):** page gutter 12px (`.z-page`, Home `.hb-page`),
+  8–9px gaps between blocks, tiles/heroes padded 10–13px, list rows 48px,
+  inputs 44px, dock 58px (`--nav-offset` 76px). Tap targets stay ≥36px.
 - **Signature mark:** a short slanted red slab (`skewX`) — on every section
   eyebrow (`.z-section-title__eyebrow::before`), on the top edge of every
   `<Hero>` (`.z-hero::before`, takes `--hc`), and as the active-tab bar in the
   dock. Heroes carry a static diagonal speed-stripe texture.
-- Primary buttons (`.ant-btn-primary`, `.z-btn--solid`) are condensed caps.
+- Primary buttons (`.ant-btn-primary`, `.z-btn--solid`) are condensed caps
+  with a chamfered bottom-right corner (`clip-path`).
+- **HUD layer** (end of `ui.css`): neutral-ink corner brackets on tiles,
+  lists, agenda and move cards (`::before`/`::after`, so don't use those
+  pseudos on `.z-tile`/`.hb-tile`/`.z-list` for anything else), racing
+  chevrons top-right of a `<Hero>` with no `right` slot, a red rule under
+  every page title, and a faint drafting grid + red horizon on `.app-root`
+  (static paint; a wallpaper replaces it). Red stays a signal — brackets
+  are ink, not accent.
 
 ## Critical conventions
 
