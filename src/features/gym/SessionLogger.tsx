@@ -529,7 +529,7 @@ export function SessionLogger() {
         {isRest ? (
           <div style={{
             textAlign: "center", padding: "48px 24px", color: "var(--ink-soft)",
-            background: "var(--surface)", borderRadius: 18, border: "1px solid var(--border)",
+            background: "var(--surface)", borderRadius: 12, border: "1px solid var(--border)",
           }}>
             <div style={{ marginBottom: 10 }}><TbMoon size={48} style={{ color: "var(--accent)" }} /></div>
             <div style={{ fontWeight: 700, fontSize: 15, color: "var(--ink)" }}>Recovery day</div>

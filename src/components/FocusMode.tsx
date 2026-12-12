@@ -72,7 +72,7 @@ export function FocusMode({ task, onClose }: Props) {
 
         {/* Task title */}
         <div style={{
-          fontFamily: '"Cinzel", serif', fontWeight: 700,
+          fontFamily: "var(--font-display)", fontWeight: 700,
           fontSize: 14, letterSpacing: "0.2em", textTransform: "uppercase",
           color: "var(--ink-soft)", marginBottom: 24,
         }}>

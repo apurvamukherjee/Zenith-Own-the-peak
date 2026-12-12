@@ -119,7 +119,7 @@ export function TaskListView() {
               message.success(`Added "${s}"`);
             }}
             style={{
-              fontSize: 12, padding: "3px 10px", borderRadius: 16,
+              fontSize: 12, padding: "3px 10px", borderRadius: 12,
               background: `${list.color}15`, color: list.color,
               border: `1px solid ${list.color}30`, cursor: "pointer", fontWeight: 600,
             }}>

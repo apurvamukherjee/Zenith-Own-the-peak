@@ -1,7 +1,7 @@
 .gl-page { display: flex; flex-direction: column; align-items: center; gap: 16px; padding: 8px 16px 28px; }
 .gl-card {
   position: relative; overflow: hidden; isolation: isolate; width: 100%; max-width: 400px; aspect-ratio: 9 / 15;
-  display: flex; flex-direction: column; align-items: center; padding: 28px 22px 20px; border-radius: 32px; color: #fff;
+  display: flex; flex-direction: column; align-items: center; padding: 28px 22px 20px; border-radius: 14px; color: #fff;
   background: linear-gradient(160deg, #08060a 0%, #1a0509 34%, #4a0d18 72%, #8e1426 100%);
   box-shadow: 0 30px 60px -30px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.12), inset 0 0 0 1px rgba(255, 255, 255, 0.06);
 }
@@ -18,7 +18,7 @@
 .gl-pillars span { display: inline-flex; align-items: center; gap: 4px; opacity: 0.55; }
 .gl-pillars span.is-done { opacity: 1; }
 .gl-pillars em { font-style: normal; color: #fff; }
-.gl-streak { display: flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 14px; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 22px; font-weight: 800; }
+.gl-streak { display: flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 14px; font-family: var(--font-display); font-stretch: 80%; font-size: 22px; font-weight: 800; }
 .gl-streak svg { color: #ff2740; filter: drop-shadow(0 0 8px rgba(255, 39, 64, 0.6)); }
 .gl-week { display: flex; gap: 6px; margin-top: 10px; }
 .gl-week i { width: 18px; height: 18px; border-radius: 6px; background: rgba(255, 255, 255, 0.1); }

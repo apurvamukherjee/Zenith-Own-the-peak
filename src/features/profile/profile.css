@@ -9,7 +9,7 @@
   display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 6px; padding: 9px 10px; border-radius: 14px;
   background: color-mix(in srgb, var(--ink) 5%, transparent); border: 1px solid color-mix(in srgb, var(--ink) 8%, transparent);
 }
-.pf-chips b { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.pf-chips b { font-family: var(--font-display); font-stretch: 80%; font-size: 18px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .pf-chips small { grid-column: 1 / -1; font-size: 10.5px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
 .pf-tile { min-height: 100px; }
@@ -20,7 +20,7 @@
 .pf-bw { padding: 14px; }
 .pf-bw__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .pf-bw__stats small { display: block; font-size: 11px; font-weight: 700; color: var(--ink-soft); }
-.pf-bw__stats b { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
+.pf-bw__stats b { font-family: var(--font-display); font-stretch: 80%; font-size: 24px; font-weight: 800; font-variant-numeric: tabular-nums; }
 .pf-bw__stats em { font-style: normal; font-size: 12px; color: var(--ink-soft); }
 .pf-bw__chart { height: 130px; margin-top: 10px; }
 .pf-muted { margin-top: 8px; font-size: 12.5px; color: var(--ink-soft); }
@@ -32,4 +32,4 @@
 .pf-module__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; margin: 10px 0 0; }
 .pf-module.is-wide .pf-module__stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .pf-module__stats dt { font-size: 10.5px; font-weight: 700; color: var(--ink-soft); }
-.pf-module__stats dd { margin: 1px 0 0; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 15px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }
+.pf-module__stats dd { margin: 1px 0 0; font-family: var(--font-display); font-stretch: 80%; font-size: 15px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; }

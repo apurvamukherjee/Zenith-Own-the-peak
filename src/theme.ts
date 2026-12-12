@@ -1,22 +1,24 @@
 import { theme as antdTheme, type ThemeConfig } from "antd";
 
+// Redline: tighter radii than the old gothic theme (14 → 10) — harder edges
+// read faster and more aggressive on a training app.
 const shared = {
-  borderRadius: 14,
+  borderRadius: 10,
   fontFamily: "Inter, system-ui, sans-serif",
   fontSizeHeading2: 26,
   controlHeight: 40,
 };
 const components = {
-  Card: { borderRadiusLG: 18, paddingLG: 18 },
-  Button: { fontWeight: 600, borderRadius: 12, controlHeight: 44 },
+  Card: { borderRadiusLG: 14, paddingLG: 18 },
+  Button: { fontWeight: 700, borderRadius: 10, controlHeight: 44 },
   InputNumber: { controlHeight: 44 },
-  Segmented: { borderRadius: 12 },
+  Segmented: { borderRadius: 10 },
 };
 
 export type Mode = "light" | "dark";
 
 // `accentOverride`: Reward Vault equipped accent theme's resolved hex for the
-// current mode (undefined/omitted = default gothic red). Only ever feeds
+// current mode (undefined/omitted = default Redline red). Only ever feeds
 // colorPrimary/colorInfo — the brand-color tokens — never colorError/Success/
 // Warning, which stay semantic.
 export function getTheme(mode: Mode, accentOverride?: string): ThemeConfig {
@@ -29,7 +31,7 @@ export function getTheme(mode: Mode, accentOverride?: string): ThemeConfig {
     hashed: false,
   };
   if (mode === "dark") {
-    const accent = accentOverride ?? "#ff2740";
+    const accent = accentOverride ?? "#ff2a3c";
     return {
       ...base,
       algorithm: antdTheme.darkAlgorithm,
@@ -37,30 +39,30 @@ export function getTheme(mode: Mode, accentOverride?: string): ThemeConfig {
         ...shared,
         colorPrimary: accent,
         colorInfo: accent,
-        colorSuccess: "#37d67a",
-        colorWarning: "#f6b93b",
-        colorError: "#ff5c7a",
-        colorBgLayout: "#08080a",
-        colorBgContainer: "#16131a",
-        colorBgElevated: "#1c1822",
-        colorBorderSecondary: "#2a2330",
-        colorTextHeading: "#f3eef2",
+        colorSuccess: "#c8ff2e",
+        colorWarning: "#ffb02e",
+        colorError: "#ff4d5e",
+        colorBgLayout: "#050506",
+        colorBgContainer: "#101013",
+        colorBgElevated: "#17171b",
+        colorBorderSecondary: "#232329",
+        colorTextHeading: "#f6f6f7",
       },
       components,
     };
   }
-  const accent = accentOverride ?? "#c8112a";
+  const accent = accentOverride ?? "#e0102a";
   return {
     ...base,
     token: {
       ...shared,
       colorPrimary: accent,
       colorInfo: accent,
-      colorSuccess: "#12b3a1",
-      colorWarning: "#b8860b",
-      colorError: "#c8112a",
-      colorBgLayout: "#f5f0f0",
-      colorTextHeading: "#1a0f13",
+      colorSuccess: "#3f7d00",
+      colorWarning: "#b86e00",
+      colorError: "#c8102a",
+      colorBgLayout: "#f3f3f4",
+      colorTextHeading: "#0b0b0d",
     },
     components,
   };
@@ -71,6 +73,6 @@ export const VIOLET = "var(--accent)";
 
 // Concrete hexes for contexts where CSS vars don't resolve (recharts SVG attrs).
 export const TOKENS = {
-  light: { accent: "#c8112a", teal: "#d05018", gold: "#b8860b", danger: "#ff5c7a", info: "#3b6fd4", success: "#0f9d8a", grid: "rgba(140,90,95,0.18)", ink: "#7a6a70" },
-  dark: { accent: "#ff2740", teal: "#ff6b3d", gold: "#f6b93b", danger: "#ff5c7a", info: "#6ea2ff", success: "#37d67a", grid: "rgba(180,160,170,0.14)", ink: "#8f8590" },
+  light: { accent: "#e0102a", teal: "#e2530f", gold: "#c27a00", danger: "#c8102a", info: "#2f62d6", success: "#3f7d00", grid: "rgba(20,20,30,0.10)", ink: "#6b6b74" },
+  dark: { accent: "#ff2a3c", teal: "#ff6a1f", gold: "#ffb02e", danger: "#ff4d5e", info: "#5b9dff", success: "#c8ff2e", grid: "rgba(255,255,255,0.08)", ink: "#8a8a94" },
 };

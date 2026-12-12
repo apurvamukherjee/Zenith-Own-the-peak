@@ -1,9 +1,9 @@
 /* Self-hosted (public/fonts/) instead of a Google Fonts <link> — the app is
    local-first/offline, so first paint shouldn't block on an external CDN
-   round-trip. Latin-only subset (matches the app's English-only UI text);
-   each file is a variable font covering its whole weight range, exactly
-   mirroring how Google's own css2 endpoint served the same three weight
-   lists as one file each. */
+   round-trip. Latin-only subset (matches the app's English-only UI text).
+   Redline type system: Inter for body copy, Archivo (variable weight AND
+   width, 62–125%) for everything display — condensed heavy for titles and
+   numbers, expanded for the wordmark. One file covers the whole range. */
 @font-face {
   font-family: 'Inter';
   font-style: normal;
@@ -13,44 +13,39 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 @font-face {
-  font-family: 'Plus Jakarta Sans';
+  font-family: 'Archivo';
   font-style: normal;
-  font-weight: 600 800;
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
   font-display: swap;
-  src: url('/fonts/plus-jakarta-sans-latin.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-@font-face {
-  font-family: 'Cinzel';
-  font-style: normal;
-  font-weight: 600 900;
-  font-display: swap;
-  src: url('/fonts/cinzel-latin.woff2') format('woff2');
+  src: url('/fonts/archivo-latin.woff2') format('woff2');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
 :root {
-  --bg: #f5f0f0;
+  --font-display: "Archivo", Inter, system-ui, sans-serif;
+  --bg: #f3f3f4;
   --surface: #ffffff;
-  --ink: #1a0f13;
-  --ink-soft: #5c4b50;
-  --violet: #c8112a;
-  --accent: #c8112a;
-  --gold: #b8860b;
-  --teal: #d05018;
-  --border: #ecdada;
-  --nav-bg: rgba(255, 250, 250, 0.94);
-  --hero: linear-gradient(135deg, #1a0509 0%, #6e0f1c 55%, #c8112a 100%);
-  --ember-glow: rgba(200, 17, 42, 0.35);
-  --ember-inner: rgba(200, 17, 42, 0.14);
-  --surface-2: #faf4f4;
-  --surface-3: #f1e6e6;
-  --success: #0f9d8a;
-  --warn: #b8860b;
-  --danger: #b4172b;
-  --info: #3b6fd4;
+  --ink: #0b0b0d;
+  --ink-soft: #5d5d66;
+  --violet: #e0102a;
+  --accent: #e0102a;
+  --gold: #c27a00;
+  --teal: #e2530f;
+  --volt: #4d7c00;
+  --border: #e2e2e6;
+  --nav-bg: rgba(255, 255, 255, 0.94);
+  --hero: linear-gradient(125deg, #ff2a3c 0%, #c40f22 48%, #4a040c 100%);
+  --ember-glow: rgba(224, 16, 42, 0.32);
+  --ember-inner: rgba(224, 16, 42, 0.10);
+  --surface-2: #f8f8f9;
+  --surface-3: #ececef;
+  --success: #3f7d00;
+  --warn: #b86e00;
+  --danger: #c8102a;
+  --info: #2f62d6;
   --fs-xs: 12px; --fs-sm: 13px; --fs-md: 15px; --fs-lg: 18px; --fs-xl: 24px;
-  --r-sm: 10px; --r-md: 14px; --r-lg: 18px;
+  --r-sm: 8px; --r-md: 12px; --r-lg: 14px;
   --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
   --tap: 44px;
   /* Capacitor 8 injects --safe-area-inset-* on Android (edge-to-edge since
@@ -61,30 +56,31 @@
   --col-half: 240px;
 }
 
-/* Gothic dark: near-black with a faint blood-red undertone + aggressive red + ember accents.
-   The base isn't pure #08080a anymore — it's shifted ~2% toward #0d0608 so the whole
-   surface reads "cold blood" instead of "flat coal". Barely perceptible in isolation,
-   unmissable side-by-side. Surface and border shift with the same warmth. */
+/* Redline dark (default). True carbon black with neutral graphite surfaces —
+   no warm tint, so the one colour that matters (redline red) hits hard.
+   Volt (electric lime) is the "done / PR / win" colour; ember orange is the
+   secondary heat colour in gradients. */
 [data-theme="dark"] {
-  --bg: #0d0608;
-  --surface: #1a1013;
-  --ink: #f3eef2;
-  --ink-soft: #a89fac;
-  --violet: #ff2740;
-  --accent: #ff2740;
-  --gold: #f6b93b;
-  --teal: #ff6b3d;
-  --border: #2f1a20;
-  --nav-bg: rgba(14, 8, 10, 0.92);
-  --hero: linear-gradient(135deg, #1a0509 0%, #6e0f1c 55%, #d81f34 100%);
-  --ember-glow: rgba(255, 39, 64, 0.40);
-  --ember-inner: rgba(255, 39, 64, 0.18);
-  --surface-2: #221519;
-  --surface-3: #2c1b20;
-  --success: #37d67a;
-  --warn: #f6b93b;
-  --danger: #ff6b7d;
-  --info: #6ea2ff;
+  --bg: #050506;
+  --surface: #101013;
+  --ink: #f6f6f7;
+  --ink-soft: #9a9aa4;
+  --violet: #ff2a3c;
+  --accent: #ff2a3c;
+  --gold: #ffb02e;
+  --teal: #ff6a1f;
+  --volt: #c8ff2e;
+  --border: #232329;
+  --nav-bg: rgba(8, 8, 10, 0.92);
+  --hero: linear-gradient(125deg, #ff2a3c 0%, #c40f22 46%, #3a030a 100%);
+  --ember-glow: rgba(255, 42, 60, 0.38);
+  --ember-inner: rgba(255, 42, 60, 0.14);
+  --surface-2: #17171b;
+  --surface-3: #1f1f24;
+  --success: #c8ff2e;
+  --warn: #ffb02e;
+  --danger: #ff4d5e;
+  --info: #5b9dff;
 }
 
 * { box-sizing: border-box; }
@@ -133,7 +129,7 @@ input, textarea, [contenteditable="true"], pre, code, .selectable {
   overflow: hidden;
   backdrop-filter: blur(16px);
   -webkit-backdrop-filter: blur(16px);
-  border-radius: 16px;
+  border-radius: 12px;
   border: 1px solid rgba(255, 255, 255, 0.06);
   transition: transform 0.18s ease, box-shadow 0.18s ease;
 }
@@ -156,20 +152,24 @@ html.theme-ready *, html.theme-ready *::before, html.theme-ready *::after {
 }
 
 h1, h2, h3, h4, .display {
-  font-family: "Plus Jakarta Sans", Inter, sans-serif;
+  font-family: var(--font-display); font-stretch: 80%;
+  /* Redline: display type runs condensed — more weight per pixel of width,
+     the athletic-broadcast look. Numbers keep tabular figures. */
+  font-stretch: 86%;
   /* UI #4 — tabular numerals kill horizontal jitter in streak/percentage counters */
   font-variant-numeric: tabular-nums;
 }
 
-/* UI #3 — Cinzel escapes the splash. Used by SectionTitle's eyebrow so every
-   page's section headers tie back to the splash's gothic mood. */
+/* Redline eyebrow — condensed heavy caps with wide tracking, the label voice
+   used above every section and hero. (Class name kept for compatibility.) */
 .gothic-eyebrow {
-  font-family: "Cinzel", "Plus Jakarta Sans", serif;
-  font-weight: 700;
-  letter-spacing: 0.2em;
+  font-family: var(--font-display); font-stretch: 80%;
+  font-stretch: 75%;
+  font-weight: 800;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--accent);
-  font-size: var(--fs-xs);
+  font-size: 11.5px;
 }
 
 /* UI #2 — red-tinted shimmer, replaces the old grey shimmer keyframes.
@@ -254,7 +254,7 @@ h1, h2, h3, h4, .display {
    and dark-fantasy games. We only apply it where we actually want that mood
    (splash wordmark, About page hero) — nowhere in the app UI, so Inter/Jakarta
    stay in charge everywhere else. */
-.gothic { font-family: "Cinzel", "Plus Jakarta Sans", serif; font-weight: 800; letter-spacing: 0.06em; }
+.gothic { font-family: var(--font-display); font-stretch: 125%; font-weight: 900; letter-spacing: 0.06em; }
 
 /* -----------------------------------------------------------------------------
    SPLASH — glitch / scanline / breathing glow
@@ -355,7 +355,7 @@ h1, h2, h3, h4, .display {
     inset 0 0 0 1px var(--ember-inner),
     0 0 22px -12px var(--ember-glow),
     0 6px 24px -18px rgba(0, 0, 0, 0.5);
-  border-radius: 16px;
+  border-radius: 12px;
 }
 
 /* Ember ring: use around progress rings / avatars. Pure outer halo, no
@@ -540,7 +540,7 @@ html[data-contrast="high"] .text-ember {
 .z-card {
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 22px;
+  border-radius: 14px;
   padding: var(--sp-4);
   box-shadow: 0 12px 26px -22px rgba(0,0,0,.7);
 }
@@ -549,7 +549,7 @@ html[data-contrast="high"] .text-ember {
 .z-card--press:active { transform: scale(.98); }
 .z-chip {
   display: inline-flex; align-items: center; gap: 6px; min-height: 32px;
-  padding: 0 12px; border-radius: 999px; font-size: var(--fs-xs); font-weight: 600;
+  padding: 0 12px; border-radius: 8px; font-size: var(--fs-xs); font-weight: 700;
   background: var(--surface-2); border: 1px solid var(--border); color: var(--ink-soft);
 }
 .z-chip--on { color: var(--accent); border-color: var(--accent); background: var(--ember-inner); }
@@ -560,7 +560,7 @@ html[data-contrast="high"] .text-ember {
 }
 .z-iconbtn:active { background: var(--surface-3); }
 .z-stat-label { font-size: var(--fs-xs); color: var(--ink-soft); font-weight: 600; }
-.z-stat-value { font-size: var(--fs-xl); font-weight: 800; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-variant-numeric: tabular-nums; }
+.z-stat-value { font-size: 26px; font-weight: 800; font-family: var(--font-display); font-stretch: 78%; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
 .z-ok { color: var(--success); } .z-warn { color: var(--warn); } .z-bad { color: var(--danger); }
 
 @media (min-width: 900px) {
@@ -583,11 +583,11 @@ html[data-contrast="high"] .text-ember {
 .dock--hidden { transform: translateY(140%); opacity: 0; pointer-events: none; }
 .dock__track {
   position: relative; display: grid; grid-template-columns: repeat(5, 1fr);
-  height: 64px; padding: 6px; border-radius: 26px;
+  height: 64px; padding: 6px; border-radius: 12px;
   background: var(--nav-bg);
-  border: 1px solid color-mix(in srgb, var(--ink) 12%, transparent);
-  box-shadow: 0 14px 34px -14px rgba(0,0,0,.6), 0 2px 10px -4px var(--ember-glow),
-    inset 0 1px 0 color-mix(in srgb, var(--ink) 10%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
+  box-shadow: 0 18px 40px -16px rgba(0,0,0,.75),
+    inset 0 1px 0 color-mix(in srgb, var(--ink) 8%, transparent);
   contain: layout paint;
   transform: translateZ(0);
 }
@@ -598,29 +598,38 @@ html[data-contrast="high"] .text-ember {
     backdrop-filter: blur(20px) saturate(160%);
   }
 }
+/* Redline indicator: a lit slab under the active tab with a hard red bar on
+   its top edge — reads like a tachometer needle sitting in the redline. */
 .dock__indicator {
   position: absolute; top: 6px; bottom: 6px; left: 6px;
-  width: calc((100% - 12px) / 5); border-radius: 20px;
-  background: var(--ember-inner);
-  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent);
+  width: calc((100% - 12px) / 5); border-radius: 12px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 22%, transparent), color-mix(in srgb, var(--accent) 4%, transparent));
   transition: transform .3s cubic-bezier(.22,1,.36,1), opacity .2s ease;
   will-change: transform; pointer-events: none;
+}
+.dock__indicator::before {
+  content: ""; position: absolute; top: -6px; left: 22%; right: 22%; height: 3px;
+  border-radius: 0 0 3px 3px; background: var(--accent);
+  box-shadow: 0 0 12px var(--accent), 0 0 2px var(--accent);
 }
 .dock__item {
   position: relative; z-index: 1; display: flex; flex-direction: column;
   align-items: center; justify-content: center; gap: 3px; min-height: var(--tap);
-  color: var(--ink-soft); text-decoration: none; font-size: var(--fs-xs); font-weight: 600;
+  color: var(--ink-soft); text-decoration: none; font-weight: 800;
+  font-family: var(--font-display); font-stretch: 80%; font-size: 10.5px;
+  letter-spacing: 0.1em; text-transform: uppercase;
   transition: color .2s ease, transform .12s ease; -webkit-tap-highlight-color: transparent;
 }
 .dock__item:active { transform: scale(.92); }
-.dock__item.active { color: var(--accent); }
+.dock__item.active { color: var(--ink); }
+.dock__item.active svg { color: var(--accent); filter: drop-shadow(0 0 6px var(--ember-glow)); }
 
 /* ---------- Modern fields & text ----------------------------------------
    One treatment for every antd input so forms read as a single system:
    filled (not outlined) surface, 48px tall, soft radius, accent ring on focus. */
 .ant-input, .ant-input-affix-wrapper, .ant-input-number, .ant-select-selector,
 .ant-picker, .ant-input-textarea textarea {
-  border-radius: 12px !important;
+  border-radius: 10px !important;
   background: var(--surface-3) !important;
   border: 1px solid var(--border) !important;
   box-shadow: none !important;
@@ -642,11 +651,17 @@ html[data-contrast="high"] .text-ember {
 .ant-input-number-group-addon, .ant-input-group-addon {
   background: var(--surface-3) !important; border-color: transparent !important; color: var(--ink-soft);
 }
-.ant-segmented { background: var(--surface-3) !important; padding: 3px; border-radius: 14px; }
-.ant-segmented .ant-segmented-item { border-radius: 11px; min-height: 34px; line-height: 34px; font-weight: 600; font-size: var(--fs-sm); }
-.ant-segmented .ant-segmented-item-selected { background: var(--surface) !important; color: var(--accent); box-shadow: none; }
-.ant-segmented .ant-segmented-thumb { background: var(--surface) !important; border-radius: 11px; }
-.ant-btn { border-radius: 12px; font-weight: 600; }
+.ant-segmented { background: var(--surface-3) !important; padding: 3px; border-radius: 10px; }
+.ant-segmented .ant-segmented-item { border-radius: 8px; min-height: 34px; line-height: 34px; font-weight: 700; font-size: var(--fs-sm); }
+.ant-segmented .ant-segmented-item-selected { background: var(--surface) !important; color: var(--accent); box-shadow: inset 0 -2px 0 var(--accent); }
+.ant-segmented .ant-segmented-thumb { background: var(--surface) !important; border-radius: 8px; }
+.ant-btn { border-radius: 10px; font-weight: 700; }
+/* Primary actions speak in the display voice: condensed caps, hard red. */
+.ant-btn-primary:not(.ant-btn-icon-only) {
+  font-family: var(--font-display); font-stretch: 82%; font-weight: 800;
+  letter-spacing: 0.06em; text-transform: uppercase;
+  box-shadow: 0 10px 22px -12px var(--ember-glow);
+}
 .ant-btn-default:not(:disabled) { background: var(--surface-3); border-color: var(--border); color: var(--ink); }
 .ant-switch { min-width: 46px; height: 28px; }
 .ant-switch .ant-switch-handle { width: 22px; height: 22px; top: 3px; }
@@ -659,7 +674,7 @@ h2.display { letter-spacing: -0.01em; }
 
 /* Native date/time inputs used outside antd (editor, sleep backfill, etc.) get the same field look. */
 input[type="date"], input[type="time"], input[type="month"] {
-  min-height: 48px; padding: 0 12px !important; border-radius: 12px !important;
+  min-height: 48px; padding: 0 12px !important; border-radius: 10px !important;
   background: var(--surface-3) !important; border: 1px solid var(--border) !important;
   color: var(--ink) !important; font-family: inherit; font-weight: 600;
 }
@@ -670,7 +685,7 @@ input[type="date"]:focus, input[type="time"]:focus, input[type="month"]:focus {
 
 /* InputNumber with prefix/suffix nests .ant-input-number inside an affix wrapper: style the outer shell only. */
 .ant-input-number-affix-wrapper.ant-input-number-affix-wrapper {
-  background: var(--surface-3) !important; border: 1px solid var(--border) !important; border-radius: 12px !important;
+  background: var(--surface-3) !important; border: 1px solid var(--border) !important; border-radius: 10px !important;
   min-height: 48px; box-shadow: none !important;
 }
 .ant-input-number-affix-wrapper .ant-input-number, .ant-input-number-group .ant-input-number {
@@ -689,13 +704,13 @@ input[type="date"]:focus, input[type="time"]:focus, input[type="month"]:focus {
 .glowbar--hero { background: rgba(255, 255, 255, 0.22); box-shadow: none; }
 .glowbar__fill {
   position: absolute; inset: 0; border-radius: inherit; transform-origin: left center;
-  background: linear-gradient(90deg, var(--accent), var(--gold));
+  background: linear-gradient(90deg, var(--accent), var(--teal));
   box-shadow: 0 0 12px var(--ember-glow);
   transition: transform .8s cubic-bezier(.22, 1, .36, 1), background .4s ease;
   will-change: transform;
 }
 .glowbar--hero .glowbar__fill { background: linear-gradient(90deg, #fff, rgba(255, 255, 255, .75)); box-shadow: 0 0 10px rgba(255, 255, 255, .55); }
-.glowbar--done .glowbar__fill { background: linear-gradient(90deg, var(--success), var(--gold)); animation: glowbar-pop .6s ease-out; }
+.glowbar--done .glowbar__fill { background: var(--success); box-shadow: 0 0 12px color-mix(in srgb, var(--success) 55%, transparent); animation: glowbar-pop .6s ease-out; }
 .glowbar__fill::after {
   content: ""; position: absolute; inset: 0;
   background: linear-gradient(110deg, transparent 30%, rgba(255, 255, 255, .45) 50%, transparent 70%);

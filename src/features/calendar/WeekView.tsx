@@ -67,7 +67,7 @@ export function WeekView({ weekStart, onDayTap, onFocus, onTapTask, onToggleDone
     <div style={{ marginTop: 12 }}>
       <div ref={scrollRef} style={{
         position: "relative", height: 460, overflow: "auto",
-        background: "var(--surface)", borderRadius: 18, border: "1px solid var(--border)",
+        background: "var(--surface)", borderRadius: 12, border: "1px solid var(--border)",
       }}>
         <div style={{ position: "relative", width: GUTTER + 7 * COL_W }}>
           {/* Sticky day header */}

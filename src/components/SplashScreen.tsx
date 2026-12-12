@@ -303,7 +303,7 @@ export function SplashScreen({ onDone }: { onDone: () => void }) {
       <div style={{ display: "flex", alignItems: "center", gap: 10, marginTop: 18, zIndex: 2 }}>
         <Ornament k={k} />
         <div style={{
-          fontFamily: "Cinzel, serif", fontSize: 12, fontWeight: 600, letterSpacing: "0.5em",
+          fontFamily: "var(--font-display)", fontSize: 12, fontWeight: 600, letterSpacing: "0.5em",
           textTransform: "uppercase", marginRight: "-0.5em", whiteSpace: "nowrap",
         }}>
           {"OWN THE PEAK".split("").map((ch, i) => (

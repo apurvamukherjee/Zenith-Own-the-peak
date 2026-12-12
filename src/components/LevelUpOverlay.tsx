@@ -30,7 +30,7 @@ function lineFor(level: number): string {
 }
 
 // Full-screen cinematic level-up moment. 2.8s then auto-dismisses (or tap to
-// skip early). Gothic — red particles, Cinzel title, dark background.
+// skip early). Redline — red particles, condensed display title, dark background.
 // Does not block interaction (pointer-events: none on the overlay).
 export function LevelUpOverlay({ level, name, onDone }: Props) {
   const [visible, setVisible] = useState(true);
@@ -102,18 +102,18 @@ export function LevelUpOverlay({ level, name, onDone }: Props) {
             transition={reducedMotion ? { duration: 0.01 } : { type: "spring", stiffness: 200, damping: 14, delay: 0.15 }}
           >
             <div style={{ fontSize: 12, letterSpacing: "0.5em", color: "var(--ink-soft)", marginBottom: 8,
-              fontFamily: '"Cinzel", serif', fontWeight: 600, textTransform: "uppercase" }}>
+              fontFamily: "var(--font-display)", fontWeight: 600, textTransform: "uppercase" }}>
               Level up
             </div>
             <div style={{
-              fontFamily: '"Cinzel", serif', fontWeight: 900,
+              fontFamily: "var(--font-display)", fontWeight: 900,
               fontSize: 72, lineHeight: 1, color: "var(--accent)",
               textShadow: "0 0 30px rgba(255,39,64,0.6), 0 0 60px rgba(255,39,64,0.3)",
             }}>
               {level}
             </div>
             <div style={{
-              fontFamily: '"Cinzel", serif', fontWeight: 700,
+              fontFamily: "var(--font-display)", fontWeight: 700,
               fontSize: 22, letterSpacing: "0.2em", marginTop: 10,
               color: "#f3eef2", textTransform: "uppercase",
             }}>
@@ -131,7 +131,7 @@ export function LevelUpOverlay({ level, name, onDone }: Props) {
           </motion.div>
 
           {/* XP required label */}
-          <div style={{ marginTop: 24, fontSize: 12, color: "var(--ink-soft)", letterSpacing: "0.3em", fontStyle: "italic", fontFamily: '"Cinzel", serif' }}>
+          <div style={{ marginTop: 24, fontSize: 12, color: "var(--ink-soft)", letterSpacing: "0.3em", fontStyle: "italic", fontFamily: "var(--font-display)" }}>
             {LEVELS.find((l) => l.level === level)?.xpRequired.toLocaleString()} XP
           </div>
 

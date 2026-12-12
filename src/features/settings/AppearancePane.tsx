@@ -14,10 +14,10 @@ import { useDraft } from "./useDraft";
 // it stays honest if the palette changes.
 function ThemePreview({ mode }: { mode: "dark" | "light" }) {
   const dark = mode === "dark";
-  const bg = dark ? "#0d0608" : "#f5f0f0";
-  const surface = dark ? "#1a1013" : "#ffffff";
-  const ink = dark ? "#f3eef2" : "#1a0f13";
-  const accent = dark ? "#ff2740" : "#c8112a";
+  const bg = dark ? "#050506" : "#f3f3f4";
+  const surface = dark ? "#101013" : "#ffffff";
+  const ink = dark ? "#f6f6f7" : "#0b0b0d";
+  const accent = dark ? "#ff2a3c" : "#e0102a";
   return (
     <div className="zs-preview" style={{ background: bg }}>
       <div className="zs-preview__card" style={{ background: surface }}>

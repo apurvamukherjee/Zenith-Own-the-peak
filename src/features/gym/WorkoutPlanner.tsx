@@ -89,7 +89,7 @@ function DayCard({ dayId }: { dayId: number }) {
   const totalSets = exercises.reduce((s, e) => s + e.sets, 0);
 
   return (
-    <Card size="small" style={{ marginBottom: 14, borderRadius: 16, borderLeft: "3px solid var(--accent)" }}
+    <Card size="small" style={{ marginBottom: 14, borderRadius: 12, borderLeft: "3px solid var(--accent)" }}
       styles={{ header: { border: "none", paddingBottom: 0 } }}
       title={
         <div className="display" style={{ padding: "4px 0", fontWeight: 800, fontSize: 16 }}>{day.name}</div>

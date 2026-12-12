@@ -7,19 +7,19 @@
 /* ---------- Header ------------------------------------------------------ */
 .hb-header { display: flex; align-items: center; gap: 12px; }
 .hb-avatar { flex-shrink: 0; display: inline-flex; border-radius: 50%; }
-.hb-avatar .ant-avatar { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; }
+.hb-avatar .ant-avatar { font-family: var(--font-display); font-stretch: 80%; font-weight: 800; }
 .hb-header__text { flex: 1; min-width: 0; }
 .hb-greet {
   display: flex; align-items: center; gap: 5px; white-space: nowrap; overflow: hidden;
-  font-family: "Cinzel", "Plus Jakarta Sans", serif; font-style: italic; font-weight: 600;
-  font-size: 11.5px; letter-spacing: 0.08em; color: var(--ink-soft);
+  font-family: var(--font-display); font-stretch: 75%; font-weight: 800; text-transform: uppercase;
+  font-size: 11.5px; letter-spacing: 0.18em; color: var(--ink-soft);
 }
 .hb-greet svg { color: var(--accent); flex-shrink: 0; }
-.hb-header h1 { margin: 1px 0 0; font-size: 25px; font-weight: 800; line-height: 1.08; letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hb-header h1 { margin: 2px 0 0; font-size: 34px; font-weight: 900; font-stretch: 72%; line-height: 0.95; letter-spacing: 0; text-transform: uppercase; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hb-tagline { font-size: 12px; color: var(--ink-soft); font-style: italic; margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hb-tagline b { font-style: normal; font-weight: 700; color: var(--ink); opacity: 0.85; }
 .hb-header__actions {
-  display: flex; gap: 2px; padding: 3px; border-radius: 16px; flex-shrink: 0;
+  display: flex; gap: 2px; padding: 3px; border-radius: 12px; flex-shrink: 0;
   background: color-mix(in srgb, var(--surface) 75%, transparent);
   border: 1px solid color-mix(in srgb, var(--ink) 9%, transparent);
 }
@@ -34,14 +34,14 @@
 .hb-compact-anchor { position: sticky; top: 0; z-index: 8; height: 0; margin-bottom: -12px; }
 .hb-compact {
   position: absolute; left: -6px; right: -6px; top: 6px; cursor: pointer;
-  display: flex; align-items: center; gap: 10px; padding: 6px 14px 6px 7px; border-radius: 18px;
+  display: flex; align-items: center; gap: 10px; padding: 6px 14px 6px 7px; border-radius: 12px;
   background: color-mix(in srgb, var(--surface) 80%, transparent);
   -webkit-backdrop-filter: blur(16px) saturate(150%); backdrop-filter: blur(16px) saturate(150%);
   border: 1px solid color-mix(in srgb, var(--ink) 10%, transparent);
   box-shadow: 0 14px 30px -18px rgba(0, 0, 0, 0.7);
 }
 .hb-compact__text { flex: 1; font-size: 13px; }
-.hb-compact__text b { font-family: "Plus Jakarta Sans", sans-serif; font-weight: 800; font-variant-numeric: tabular-nums; }
+.hb-compact__text b { font-family: var(--font-display); font-stretch: 80%; font-weight: 800; font-variant-numeric: tabular-nums; }
 .hb-compact__text span { color: var(--ink-soft); font-size: 12px; }
 .hb-compact__streak { display: inline-flex; align-items: center; gap: 3px; font-weight: 800; color: var(--accent); font-variant-numeric: tabular-nums; }
 
@@ -104,8 +104,8 @@
   text-align: center; pointer-events: none;
 }
 .hb-score {
-  font-family: "Plus Jakarta Sans", Inter, sans-serif; font-weight: 800; font-size: 23cqw;
-  line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums;
+  font-family: var(--font-display); font-stretch: 72%; font-weight: 900; font-size: 30cqw;
+  line-height: 0.9; letter-spacing: -0.02em; font-variant-numeric: tabular-nums;
 }
 .hb-score small { font-size: 9.5cqw; margin-left: 1px; color: var(--ink-soft); font-weight: 700; letter-spacing: 0; }
 .hb-summit.is-urgent .hb-score { color: var(--danger); }
@@ -140,13 +140,14 @@
   transition: background 0.3s, box-shadow 0.3s;
 }
 .hb-pillar.is-done .hb-pillar__dot { background: var(--c); box-shadow: 0 0 10px color-mix(in srgb, var(--c) 70%, transparent); }
-.hb-pillar__label { font-size: clamp(10.5px, 3.1vw, 12px); font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
+.hb-pillar__label { font-size: clamp(10px, 2.9vw, 11px); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); white-space: nowrap; }
 .hb-pillar__value {
-  margin-left: auto; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: clamp(11.5px, 3.5vw, 14px); font-weight: 800;
+  margin-left: auto; font-family: var(--font-display); font-stretch: 80%; font-size: clamp(13px, 4vw, 16px); font-weight: 900;
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-variant-numeric: tabular-nums; min-width: 0;
 }
 .hb-pillar__track {
-  position: relative; display: block; height: 3px; margin-top: 6px; border-radius: 3px; overflow: hidden;
+  position: relative; display: block; height: 5px; margin-top: 6px; border-radius: 1px; overflow: hidden;
+  transform: skewX(-20deg);
   background: color-mix(in srgb, var(--c) 14%, transparent);
 }
 .hb-pillar__track i {
@@ -176,7 +177,7 @@
   55% { transform: scale(0.96, 1.06) rotate(3deg); }
   80% { transform: scale(1.03, 0.98) rotate(-1deg); }
 }
-.hb-flame .display { font-size: 22px; font-weight: 800; color: var(--ink); line-height: 1; }
+.hb-flame .display { font-size: 30px; font-weight: 900; font-stretch: 72%; color: var(--ink); line-height: 1; }
 .hb-flame__burst {
   position: absolute; left: -8px; right: -8px; top: -14px; bottom: -6px; border-radius: 50%; pointer-events: none;
   background: radial-gradient(circle at 50% 60%, #d81f34 0%, var(--accent) 50%, rgba(255, 39, 64, 0) 75%);
@@ -194,7 +195,7 @@
 .hb-week { display: flex; align-items: flex-end; gap: clamp(4px, 1.4vw, 7px); flex-shrink: 0; }
 .hb-week__day { display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .hb-week__track {
-  position: relative; width: clamp(6px, 2vw, 9px); height: 28px; border-radius: 999px; overflow: hidden;
+  position: relative; width: clamp(6px, 2vw, 9px); height: 28px; border-radius: 2px; overflow: hidden;
   background: color-mix(in srgb, var(--ink) 7%, transparent);
   box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--ink) 6%, transparent);
 }
@@ -218,11 +219,11 @@
 
 /* Level chip — header right. */
 .hb-lv {
-  position: relative; display: inline-flex; align-items: baseline; gap: 5px; padding: 4px 10px 6px; border-radius: 999px;
+  position: relative; display: inline-flex; align-items: baseline; gap: 5px; padding: 4px 10px 6px; border-radius: 6px;
   font-size: 11px; font-weight: 600; color: var(--ink-soft); overflow: hidden; white-space: nowrap;
   background: color-mix(in srgb, var(--ink) 6%, transparent);
 }
-.hb-lv b { font-family: "Cinzel", serif; font-weight: 800; font-size: 11.5px; color: var(--accent); letter-spacing: 0.04em; }
+.hb-lv b { font-family: var(--font-display); font-stretch: 80%; font-weight: 800; font-size: 11.5px; color: var(--accent); letter-spacing: 0.04em; }
 .hb-lv__bar { position: absolute; left: 10px; right: 10px; bottom: 3px; height: 2px; border-radius: 2px; background: color-mix(in srgb, var(--ink) 10%, transparent); overflow: hidden; }
 .hb-lv__bar i { display: block; height: 100%; transform-origin: 0 50%; background: linear-gradient(90deg, var(--accent), var(--gold)); }
 
@@ -242,7 +243,7 @@
 .hb-deck__track::-webkit-scrollbar { display: none; }
 .hb-move {
   position: relative; overflow: hidden; isolation: isolate; flex: 0 0 86%; scroll-snap-align: start;
-  display: flex; gap: 12px; padding: 14px; border-radius: 22px; background: var(--surface);
+  display: flex; gap: 12px; padding: 14px; border-radius: 14px; background: var(--surface);
   border: 1px solid color-mix(in srgb, var(--c) 30%, var(--border));
   box-shadow: 0 16px 30px -24px var(--c);
 }
@@ -255,13 +256,13 @@
 }
 .hb-move__body { flex: 1; min-width: 0; }
 .hb-move__eyebrow { font-size: 10px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; color: var(--c); }
-.hb-move__title { font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 16px; font-weight: 800; line-height: 1.25; margin-top: 2px; }
+.hb-move__title { font-family: var(--font-display); font-stretch: 82%; font-size: 19px; font-weight: 900; line-height: 1.1; text-transform: uppercase; margin-top: 2px; }
 .hb-move__detail { font-size: 12.5px; color: var(--ink-soft); line-height: 1.38; margin-top: 2px; }
 .hb-move__actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 11px; }
 
 /* ---------- Training ---------------------------------------------------- */
 .hb-train {
-  position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 24px; padding: 16px;
+  position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 14px; padding: 16px;
   color: #fff; background: var(--hero);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.2),
     0 24px 48px -24px rgba(0, 0, 0, 0.75), 0 6px 20px -10px var(--ember-glow);
@@ -273,7 +274,7 @@
 .hb-train--rest { background: linear-gradient(135deg, #0b0710 0%, #22131c 55%, #4a1a26 100%); }
 .hb-train__content { position: relative; z-index: 1; }
 .hb-train__eyebrow { display: flex; align-items: center; gap: 5px; font-size: 10.5px; font-weight: 800; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255, 255, 255, 0.72); }
-.hb-train__title { display: flex; align-items: center; gap: 6px; font-size: 27px; font-weight: 800; line-height: 1.1; margin-top: 3px; letter-spacing: -0.015em; }
+.hb-train__title { display: flex; align-items: center; gap: 6px; font-size: 34px; font-weight: 900; font-stretch: 74%; line-height: 1; margin-top: 4px; text-transform: uppercase; }
 .hb-train__rocky { display: inline-flex; color: #f6b93b; filter: drop-shadow(0 0 6px rgba(246, 185, 59, 0.7)); }
 .hb-train__chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
 .hb-chip {
@@ -303,7 +304,7 @@
 .hb-bento .hb-water { grid-row: span 2; }
 .hb-tile {
   position: relative; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; min-width: 0;
-  padding: 12px; border-radius: 22px; background: var(--surface); border: 1px solid var(--border); color: inherit;
+  padding: 12px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); color: inherit;
   cursor: pointer; box-shadow: 0 12px 26px -22px rgba(0, 0, 0, 0.7);
   transition: transform 0.16s cubic-bezier(.22, 1, .36, 1);
 }
@@ -313,7 +314,7 @@
 .hb-tile__label { flex: 1; font-size: 12px; font-weight: 700; color: var(--ink-soft); }
 .hb-tile__open { width: 28px; height: 28px; margin: -4px -4px 0 0; display: grid; place-items: center; border-radius: 9px; color: var(--ink-soft); opacity: 0.55; }
 .hb-tile__big { margin-top: auto; padding-top: 10px; display: flex; align-items: baseline; gap: 4px; min-width: 0; }
-.hb-tile__big .display { font-size: 25px; font-weight: 800; letter-spacing: -0.025em; line-height: 1; white-space: nowrap; }
+.hb-tile__big .display { font-size: 30px; font-weight: 900; font-stretch: 76%; letter-spacing: -0.01em; line-height: 1; white-space: nowrap; }
 .hb-tile__big small { font-size: 11.5px; font-weight: 700; color: var(--ink-soft); white-space: nowrap; }
 .hb-tile__foot { display: flex; align-items: center; gap: 4px; margin-top: 7px; font-size: 11px; color: var(--ink-soft); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .hb-tile.is-stale .hb-tile__big { opacity: 0.45; }
@@ -347,7 +348,7 @@
 .hb-sleepbar { height: 5px; margin-top: 9px; border-radius: 4px; overflow: hidden; background: color-mix(in srgb, var(--gold) 14%, transparent); }
 .hb-sleepbar i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, var(--gold), var(--teal)); }
 .hb-study__next {
-  margin-top: auto; padding-top: 10px; font-family: "Plus Jakarta Sans", Inter, sans-serif; font-size: 14px; font-weight: 800; line-height: 1.3;
+  margin-top: auto; padding-top: 10px; font-family: var(--font-display); font-stretch: 80%; font-size: 14px; font-weight: 800; line-height: 1.3;
   display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
 }
 .hb-habits { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
@@ -360,7 +361,7 @@
 .hb-habit.is-done { color: #fff; background: var(--c); border: 1.5px solid var(--c); box-shadow: 0 8px 16px -8px var(--c); }
 
 /* ---------- Agenda ------------------------------------------------------ */
-.hb-agenda { padding: 14px 14px 10px; border-radius: 22px; background: var(--surface); border: 1px solid var(--border); }
+.hb-agenda { padding: 14px 14px 10px; border-radius: 14px; background: var(--surface); border: 1px solid var(--border); }
 .hb-agenda__head { display: flex; align-items: center; gap: 8px; margin-bottom: 4px; }
 .hb-agenda__count { margin-left: auto; font-size: 11px; font-weight: 700; color: var(--ink-soft); }
 .hb-agenda__open { width: 30px; height: 30px; display: grid; place-items: center; border-radius: 10px; color: var(--ink-soft); background: color-mix(in srgb, var(--ink) 6%, transparent); }
@@ -404,7 +405,7 @@
 .hb-shortcuts::-webkit-scrollbar { display: none; }
 .hb-shortcut { flex: 0 0 auto; width: 62px; display: flex; flex-direction: column; align-items: center; gap: 6px; font-size: 11px; font-weight: 700; color: var(--ink-soft); }
 .hb-shortcut__icon {
-  width: 54px; height: 54px; border-radius: 18px; display: grid; place-items: center; color: var(--c);
+  width: 54px; height: 54px; border-radius: 12px; display: grid; place-items: center; color: var(--c);
   background: linear-gradient(160deg, color-mix(in srgb, var(--c) 20%, var(--surface)), var(--surface));
   border: 1px solid color-mix(in srgb, var(--c) 24%, var(--border));
   box-shadow: 0 12px 22px -16px var(--c);
